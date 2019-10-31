@@ -7,7 +7,7 @@
 
 # Getting Started
 
-* [Before you begin]()
+* [Before you begin](https://github.com/Superalgos/DesktopApp/wiki/Before-You-Begin)
 * [Initial setup]()
 * [Running your first backtest]()
 * [Upgrading your existing installation]()
