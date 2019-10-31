@@ -1,6 +1,6 @@
 # Introduction
 
-* Overview
+* [Overview](https://github.com/Superalgos/DesktopApp/wiki/Overview)
 * Setting the right expectations
 * Motivation
 * System requirements
