@@ -6,7 +6,7 @@ Pretty much like with every other element in the hierarchy, you may back up your
 
 A definition is the top-level element in the hierarchy, with three children elements: Trading System, Personal Data and Network. We will briefly discuss the *trading system* and leave the other two for later.
 
-### Trading System
+## Trading System
 
 ![trading-system](https://user-images.githubusercontent.com/13994516/63503987-de1a0680-c4d0-11e9-8503-9d3c92a1aa25.png)
 
