@@ -14,11 +14,11 @@
 
 # Charts
 
-* Layers panel
-* Main elements
-* Navigation
-* Floating panels
-* Layers
+* [Layers panel](https://github.com/Superalgos/DesktopApp/wiki/Layers-Panel)
+* [Main elements]()
+* [Navigation]()
+* [Floating panels]()
+* [Layers]()
 
 # Designer
 
