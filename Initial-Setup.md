@@ -23,7 +23,7 @@ You should end up with the following folder structure:
 
 > **NOTE FOR DEVELOPERS:** Instead of using the executable file to run the app, you may want to use ```node run``` from within the root ```Superalgos Desktop App``` folder, to run on your full Node Js installation.
 
-## Initial Setup: The Extended Version for Regular Folks
+## The Extended Version for Regular Folks
 
 ### Downloads
 
