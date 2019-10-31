@@ -1,4 +1,4 @@
-| Layer Manager |
+| Layers Manager |
 | :---: |
 | ![layer-manager](https://user-images.githubusercontent.com/13994516/67079737-00a86300-f194-11e9-85cb-2704afa30f04.png) |
 
