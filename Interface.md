@@ -1,6 +1,6 @@
 ## Topics
 
-* [Navigation](#navigation-1)
+* [Navigation](#navigation)
 * [Element's menu](#elements-menu)
 * [Detachment and attachment of elements](#detachment-and-attachment-of-elements)
 * [Element shortcuts](#element-shortcuts)
