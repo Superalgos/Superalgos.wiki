@@ -23,7 +23,7 @@
 # Designer
 
 * [Introduction](https://github.com/Superalgos/DesktopApp/wiki/Introduction)
-* [Workspace]()
+* [Workspace](https://github.com/Superalgos/DesktopApp/wiki/Workspace)
 * [Definitions]()
 * [Interface]()
 * [Working with strategies]()
