@@ -27,7 +27,7 @@
 * [Definitions](https://github.com/Superalgos/DesktopApp/wiki/Definitions)
 * [Interface](https://github.com/Superalgos/DesktopApp/wiki/Interface)
 * [Working with strategies](https://github.com/Superalgos/DesktopApp/wiki/Working-with-Strategies)
-* [Available variables]()
+* [Available variables](https://github.com/Superalgos/DesktopApp/wiki/Available-Variables)
 * [Conditions and formulas with data from different time periods]()
 
 # Managing Processes
