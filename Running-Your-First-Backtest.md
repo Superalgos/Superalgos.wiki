@@ -67,4 +67,4 @@ You may now navigate the charts by clicking and dragging, or by zooming in and o
 
 Congratulations! You've run your first simulation!
 
-The rest of this README file contains all the information you need to build your own strategies, modify, test and use existing ones, and eventually start trading live.
+The rest of this Wiki contains all the information you need to build your own strategies, modify, test and use existing ones, and eventually start trading live.
