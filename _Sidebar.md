@@ -32,8 +32,8 @@
 
 # Managing Processes
 
-* Network
-* Task manager, tasks, bots and processes
+* [Network](https://github.com/Superalgos/DesktopApp/wiki/Network)
+* [Task manager, tasks, bots and processes]()
 
 # Testing and Simulations
 
