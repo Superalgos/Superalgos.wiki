@@ -12,13 +12,13 @@ The Designer provides a graphic user interface (GUI) for traders to input the _r
 
 ## Topics
 
-* [Situations and Conditions](#situations-and-conditions)
-  * [Comparison and Logical Operators](#comparison-and-logical-operators)
-* [Starting a Strategy from Scratch](#starting-a-strategy-from-scratch)
+* [Situations and conditions](#situations-and-conditions)
+  * [Comparison and logical operators](#comparison-and-logical-operators)
+* [Starting a strategy from scratch](#starting-a-strategy-from-scratch)
   * [Trigger Stage](#trigger-stage)
   * [Open Stage](#open-stage)
-* [Using an Existing Strategy](#using-an-existing-strategy)
-* [Working with Multiple Strategies](#working-with-multiple-strategies)
+* [Using an existing strategy](#using-an-existing-strategy)
+* [Working with multiple strategies](#working-with-multiple-strategies)
 
 ## Situations and Conditions
 
