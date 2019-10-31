@@ -28,4 +28,4 @@ All workspaces in the ```Quick-Start-Examples``` folder include the Superalgos N
 
 ![Network-02-Tests-Live-Trading](https://user-images.githubusercontent.com/13994516/67272045-0bc50100-f4bc-11e9-82b2-5f7c565e73e6.gif)
 
-> **PRO TIP:** The [Getting Started Guide](#getting-started-guide) instructed you to start all tasks on the *Keep Datasets Up-to-Date* task manager, but only the required task to start a backtesting session on the *Tests & Live Trading* task manager. Once you become proficient with the app, you may want to start only individual tasks according to your specific needs.
+> **PRO TIP:** The Getting Started guide instructed you to start all tasks on the *Keep Datasets Up-to-Date* task manager, but only the required task to start a backtesting session on the *Tests & Live Trading* task manager. Once you become proficient with the app, you may want to start only individual tasks according to your specific needs.
