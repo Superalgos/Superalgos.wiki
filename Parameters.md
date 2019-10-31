@@ -10,10 +10,10 @@ We covered the *Base Asset* parameter when explaining [trading systems](https://
 
 ## Topics
 
-* [Exchange Fees](#exchange-fees)
+* [Exchange fees](#exchange-fees)
 * [Slippage](#slippage)
-* [Datetime Range](#datetime-range)
-* [Time Period](#time-period)
+* [Datetime range](#datetime-range)
+* [Time period](#time-period)
 
 ## Exchange Fees
 
