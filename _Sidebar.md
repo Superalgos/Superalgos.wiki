@@ -26,7 +26,7 @@
 * [Workspace](https://github.com/Superalgos/DesktopApp/wiki/Workspace)
 * [Definitions](https://github.com/Superalgos/DesktopApp/wiki/Definitions)
 * [Interface](https://github.com/Superalgos/DesktopApp/wiki/Interface)
-* [Working with strategies]()
+* [Working with strategies](https://github.com/Superalgos/DesktopApp/wiki/Working-with-Strategies)
 * [Available variables]()
 * [Conditions and formulas with data from different time periods]()
 
