@@ -2,15 +2,15 @@
 
 * [Overview](https://github.com/Superalgos/DesktopApp/wiki/Overview)
 * [Setting the right expectations](https://github.com/Superalgos/DesktopApp/wiki/Setting-the-Right-Expectations)
-* Motivation
-* System requirements
+* [Motivation](https://github.com/Superalgos/DesktopApp/wiki/Motivation)
+* [System requirements]()
 
 # Getting Started
 
-* Before you begin
-* Initial setup
-* Running your first backtest
-* Upgrading your existing installation
+* [Before you begin]()
+* [Initial setup]()
+* [Running your first backtest]()
+* [Upgrading your existing installation]()
 
 # Charts
 
