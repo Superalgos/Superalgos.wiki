@@ -11,7 +11,7 @@ Back on the charts, the following layers plot strategies' actions over the marke
 ## Topics
 
 * [Simulation](#simulation)
-* [Formulas and Conditions](#formulas-and-conditions)
+* [Formulas and conditions](#formulas-and-conditions)
 * [Strategies](#strategies)
 * [Trades](#trades)
 
