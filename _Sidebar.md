@@ -5,7 +5,7 @@
 * Motivation
 * System requirements
 
-# Getting started
+# Getting Started
 
 * Before you begin
 * Initial setup
@@ -29,18 +29,18 @@
 * Available variables
 * Conditions and formulas with data from different time periods
 
-# Managing processes
+# Managing Processes
 
 * Network
 * Task manager, tasks, bots and processes
 
-# Testing and simulations
+# Testing and Simulations
 
 * Parameters
 * Simulation layers
 * Advanced backtesting
 
-# Forward testing and live trading
+# Forward Testing and Live Trading
 
 * Getting started
 * Live trading process
@@ -49,11 +49,7 @@
 * Multiple forward-testing or live-trading sessions within the same definition
 * Poloniex API keys
 
-# Advanced use
-
-* Working with multiple definitions
-
-# Advanced use
+# Advanced Use
 
 * Working with multiple definitions
 
@@ -64,16 +60,10 @@
 * Market data / indicators seem to be outdated
 * Reporting bugs
 
-# Technical overview
+# Technical Overview
 
 * How algorithms work
 * Current bots dependencies
 * Outputs
 * Status reports
 * Logs
-
-
-
-
-
-
