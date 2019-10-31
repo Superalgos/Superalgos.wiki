@@ -1,7 +1,7 @@
 ## Topics
 
-* The Quick Version for Experienced PC Operators(#the-quick-version-for-experienced-pc-operators)
-* The Extended Version for Regular Folks(#the-extended-version-for-regular-folks)
+* [The Quick Version for Experienced PC Operators](#the-quick-version-for-experienced-pc-operators)
+* [The Extended Version for Regular Folks](#the-extended-version-for-regular-folks)
     * [Downloads](#downloads)
     * [Running the App](#running-the-app)
 
