@@ -8,8 +8,8 @@ Running more sessions than the optimal number your machine may process efficient
 
 ## Topics
 
-* [Testing Logic Variations](#testing-logic-variations)
-* [Testing on Non-Linear Date Ranges](#testing-on-non-linear-date-ranges)
+* [Testing logic variations](#testing-logic-variations)
+* [Testing on non-linear date ranges](#testing-on-non-linear-date-ranges)
 
 ## Testing Logic Variations
 
