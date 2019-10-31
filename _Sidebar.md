@@ -3,7 +3,7 @@
 * [Overview](https://github.com/Superalgos/DesktopApp/wiki/Overview)
 * [Setting the right expectations](https://github.com/Superalgos/DesktopApp/wiki/Setting-the-Right-Expectations)
 * [Motivation](https://github.com/Superalgos/DesktopApp/wiki/Motivation)
-* [System requirements]()
+* [System requirements](https://github.com/Superalgos/DesktopApp/wiki/System-Requirements)
 
 # Getting Started
 
