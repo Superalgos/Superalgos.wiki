@@ -22,6 +22,39 @@
 
 # Designer
 
+* Workspace
+* Definitions
+* Interface
+* Working with Strategies
+* Available Variables
+* Conditions and Formulas with Data from Different Time Periods
+
+# Managing Processes
+
+* Network
+* Task Manager, Tasks, Bots and Processes
+
+# Testing and Simulations
+
+* Parameters
+* Simulation Layers
+* Advanced Backtesting
+
+# Forward Testing and Live Trading
+
+* Getting Started
+* Live Trading Process
+* Live Trading History Layer
+* Execution Limitations
+* Multiple Forward-Testing or Live-Trading Sessions within the Same Definition
+* Poloniex API Keys
+
+# Advanced Use
+
+* Working with Multiple Definitions
+
+# 
+* 
 * 
 * 
 
