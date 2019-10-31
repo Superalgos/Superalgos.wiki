@@ -22,12 +22,13 @@
 
 # Designer
 
-* Workspace
-* Definitions
-* Interface
-* Working with strategies
-* Available variables
-* Conditions and formulas with data from different time periods
+* [Introduction](https://github.com/Superalgos/DesktopApp/wiki/Introduction)
+* [Workspace]()
+* [Definitions]()
+* [Interface]()
+* [Working with strategies]()
+* [Available variables]()
+* [Conditions and formulas with data from different time periods]()
 
 # Managing Processes
 
