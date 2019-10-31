@@ -1,7 +1,7 @@
 # Introduction
 
 * [Overview](https://github.com/Superalgos/DesktopApp/wiki/Overview)
-* Setting the right expectations
+* [Setting the right expectations](https://github.com/Superalgos/DesktopApp/wiki/Setting-the-Right-Expectations)
 * Motivation
 * System requirements
 
