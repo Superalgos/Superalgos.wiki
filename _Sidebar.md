@@ -1,23 +1,23 @@
 # Introduction
 
 * Overview
-* Setting the Right Expectations
+* Setting the right expectations
 * Motivation
-* System Requirements
+* System requirements
 
-# Getting Started
+# Getting started
 
-* Before You Begin
-* Initial Setup
-* Running Your First Backtest
-* Upgrading Your Existing Installation
+* Before you begin
+* Initial setup
+* Running your first backtest
+* Upgrading your existing installation
 
 # Charts
 
-* Layers Panel
-* Main Elements
+* Layers panel
+* Main elements
 * Navigation
-* Floating Panels
+* Floating panels
 * Layers
 
 # Designer
@@ -25,51 +25,51 @@
 * Workspace
 * Definitions
 * Interface
-* Working with Strategies
-* Available Variables
-* Conditions and Formulas with Data from Different Time Periods
+* Working with strategies
+* Available variables
+* Conditions and formulas with data from different time periods
 
-# Managing Processes
+# Managing processes
 
 * Network
-* Task Manager, Tasks, Bots and Processes
+* Task manager, tasks, bots and processes
 
-# Testing and Simulations
+# Testing and simulations
 
 * Parameters
-* Simulation Layers
-* Advanced Backtesting
+* Simulation layers
+* Advanced backtesting
 
-# Forward Testing and Live Trading
+# Forward testing and live trading
 
-* Getting Started
-* Live Trading Process
-* Live Trading History Layer
-* Execution Limitations
-* Multiple Forward-Testing or Live-Trading Sessions within the Same Definition
-* Poloniex API Keys
+* Getting started
+* Live trading process
+* Live trading history layer
+* Execution limitations
+* Multiple forward-testing or live-trading sessions within the same definition
+* Poloniex API keys
 
-# Advanced Use
+# Advanced use
 
-* Working with Multiple Definitions
+* Working with multiple definitions
 
-# Advanced Use
+# Advanced use
 
-* Working with Multiple Definitions
+* Working with multiple definitions
 
 # Troubleshooting
 
-* My System Gets Slow
-* On-screen Errors and Warnings
-* Market Data / Indicators Seem to be Outdated
-* Reporting Bugs
+* My system gets slow
+* On-screen errors and warnings
+* Market data / indicators seem to be outdated
+* Reporting bugs
 
-# Technical Overview
+# Technical overview
 
-* How Algorithms Work
-* Current Bots Dependencies
+* How algorithms work
+* Current bots dependencies
 * Outputs
-* Status Reports
+* Status reports
 * Logs
 
 
