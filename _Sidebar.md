@@ -17,7 +17,7 @@
 * [Layers panel](https://github.com/Superalgos/DesktopApp/wiki/Layers-Panel)
 * [Main elements](https://github.com/Superalgos/DesktopApp/wiki/Main-Elements)
 * [Navigation](https://github.com/Superalgos/DesktopApp/wiki/Navigation)
-* [Floating panels]()
+* [Floating panels](https://github.com/Superalgos/DesktopApp/wiki/Floating-Panels)
 * [Layers]()
 
 # Designer
