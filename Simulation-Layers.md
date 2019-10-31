@@ -2,7 +2,7 @@
 | :---: |
 | ![layer-manager](https://user-images.githubusercontent.com/13994516/67079737-00a86300-f194-11e9-85cb-2704afa30f04.png) |
 
-The layer manager allows you to determine which visualization layers will be available at the Layers Panel to plot the results of testing sessions over the charts.
+The layers manager allows you to determine which visualization layers will be available at the Layers Panel to plot the results of testing sessions over the charts.
 
 Back on the charts, the following layers plot strategies' actions over the market data, providing a comprehensive set of visual clues showing how strategies would behave when trading.
 
