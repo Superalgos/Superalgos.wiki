@@ -1,6 +1,6 @@
 > **Watch the [Superalgos Platform Quick Getting Started Guide video](https://www.youtube.com/watch?v=_apiM49udL0) for a quick intro. The video is slightly outdated in that the Superalgos Desktop App (the client version of the Platform) does not require a login and does not feature a menu on top. Otherwise, the content is still valid.**
 
-The first time you run the app, you will see the following screen, split in half. The top half features the space used by the _Charts_ and the bottom half features the _Designer_.
+The first time you run the app, you will see a screen split in half. The top half features the space used by the _Charts_ and the bottom half features the _Designer_.
 
 Use the control in the center of the turquoise bar to pull the bar up and down to make more room for either application.
 
