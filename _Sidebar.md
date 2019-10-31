@@ -53,10 +53,24 @@
 
 * Working with Multiple Definitions
 
-# 
-* 
-* 
-* 
+# Advanced Use
+
+* Working with Multiple Definitions
+
+# Troubleshooting
+
+* My System Gets Slow
+* On-screen Errors and Warnings
+* Market Data / Indicators Seem to be Outdated
+* Reporting Bugs
+
+# Technical Overview
+
+* How Algorithms Work
+* Current Bots Dependencies
+* Outputs
+* Status Reports
+* Logs
 
 
 
