@@ -24,7 +24,7 @@
 
 * [Introduction](https://github.com/Superalgos/DesktopApp/wiki/Introduction)
 * [Workspace](https://github.com/Superalgos/DesktopApp/wiki/Workspace)
-* [Definitions]()
+* [Definitions](https://github.com/Superalgos/DesktopApp/wiki/Definitions)
 * [Interface]()
 * [Working with strategies]()
 * [Available variables]()
