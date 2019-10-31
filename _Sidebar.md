@@ -9,7 +9,7 @@
 
 * [Before you begin](https://github.com/Superalgos/DesktopApp/wiki/Before-You-Begin)
 * [Initial setup](https://github.com/Superalgos/DesktopApp/wiki/Initial-Setup)
-* [Running your first backtest]()
+* [Running your first backtest](https://github.com/Superalgos/DesktopApp/wiki/Running-Your-First-Backtest)
 * [Upgrading your existing installation]()
 
 # Charts
