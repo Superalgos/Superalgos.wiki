@@ -37,9 +37,10 @@
 
 # Testing and Simulations
 
-* Parameters
-* Simulation layers
-* Advanced backtesting
+* [Overview](https://github.com/Superalgos/DesktopApp/wiki/Testing-Overview)
+* [Parameters]()
+* [Simulation layers()
+* [Advanced backtesting()
 
 # Forward Testing and Live Trading
 
