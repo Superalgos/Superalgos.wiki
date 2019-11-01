@@ -37,10 +37,10 @@
 * [Available variables](https://github.com/Superalgos/DesktopApp/wiki/Available-Variables)
 * [Conditions and formulas with data from different time periods](https://github.com/Superalgos/DesktopApp/wiki/Conditions-and-Formulas-with-Data-from-Different-Time-Periods)
 
-# Managing Processes
+# Network
 
-* [Network](https://github.com/Superalgos/DesktopApp/wiki/Network)
-* [Task manager, tasks, bots and processes](https://github.com/Superalgos/DesktopApp/wiki/Task-Manager,-Tasks,-Bots-and-Processes)
+* [Overview](https://github.com/Superalgos/DesktopApp/wiki/Network-Overview)
+* [Managing Processes](https://github.com/Superalgos/DesktopApp/wiki/Managing-Processes)
 
 # Testing and Simulations
 
