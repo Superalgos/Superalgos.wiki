@@ -22,10 +22,10 @@ All workspaces in the ```Quick-Start-Examples``` folder include the Superalgos N
 
 * **Keep Datasets Up-to-Date:** This task manager has several tasks, each controlling one of the bots required to keep the datasets in your machine up to date, including both sensors and indicators. If you wish to have the data up-to-date, you need to *Start All Tasks* using the menu. This is also a pre-requisite for trading live, doing paper-trading and forward testing.
 
-![Network-01-Keep-Datasets-Up-to-Date](https://user-images.githubusercontent.com/13994516/67271884-be489400-f4bb-11e9-94d6-46a7244186d6.gif)
+[![Network-01-Keep-Datasets-Up-to-Date](https://user-images.githubusercontent.com/13994516/67271884-be489400-f4bb-11e9-94d6-46a7244186d6.gif)](https://user-images.githubusercontent.com/13994516/67271884-be489400-f4bb-11e9-94d6-46a7244186d6.gif)
 
 * **Tests & Live Trading:** This is the task manager you will use to run the trading engine so that you can set up your backtesting, paper-trading, forward testing and live testing sessions. In our templates, you will always find at least two tasks, so that you may run live-trading sessions isolated from your tests. This means that you will run one instance of the trading engine for live-trading and any number of instances of the trading engine for your testing sessions.
 
-![Network-02-Tests-Live-Trading](https://user-images.githubusercontent.com/13994516/67272045-0bc50100-f4bc-11e9-82b2-5f7c565e73e6.gif)
+[![Network-02-Tests-Live-Trading](https://user-images.githubusercontent.com/13994516/67272045-0bc50100-f4bc-11e9-82b2-5f7c565e73e6.gif)](https://user-images.githubusercontent.com/13994516/67272045-0bc50100-f4bc-11e9-82b2-5f7c565e73e6.gif)
 
 > **PRO TIP:** The Getting Started guide instructed you to start all tasks on the *Keep Datasets Up-to-Date* task manager, but only the required task to start a backtesting session on the *Tests & Live Trading* task manager. Once you become proficient with the app, you may want to start only individual tasks according to your specific needs.
