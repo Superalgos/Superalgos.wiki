@@ -1,6 +1,5 @@
-# Introduction
+# Before You Begin
 
-* [Overview](https://github.com/Superalgos/DesktopApp/wiki/Overview)
 * [Setting the right expectations](https://github.com/Superalgos/DesktopApp/wiki/Setting-the-Right-Expectations)
 * [Motivation](https://github.com/Superalgos/DesktopApp/wiki/Motivation)
 * [System requirements](https://github.com/Superalgos/DesktopApp/wiki/System-Requirements)
@@ -10,6 +9,7 @@
 * [Initial setup](https://github.com/Superalgos/DesktopApp/wiki/Initial-Setup)
 * [Running your first backtest](https://github.com/Superalgos/DesktopApp/wiki/Running-Your-First-Backtest)
 * [Upgrading your existing installation](https://github.com/Superalgos/DesktopApp/wiki/Upgrading-Your-Existing-Installation)
+* [General Overview](https://github.com/Superalgos/DesktopApp/wiki/Overview)
 
 # Charts
 
