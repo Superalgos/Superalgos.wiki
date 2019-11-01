@@ -45,7 +45,7 @@
 # Forward Testing and Live Trading
 
 * [Overview](https://github.com/Superalgos/DesktopApp/wiki/Live-Trading-Overview)
-* [Getting started]()
+* [Getting ready to trade live](https://github.com/Superalgos/DesktopApp/wiki/Getting-Ready-to-Trade-Live)
 * [Live trading process]()
 * [Live trading history layer]()
 * [Execution limitations]()
