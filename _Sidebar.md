@@ -21,7 +21,7 @@
 
 # Designer
 
-* [Introduction](https://github.com/Superalgos/DesktopApp/wiki/Introduction)
+* [Overview](https://github.com/Superalgos/DesktopApp/wiki/Designer-Overview)
 * [Workspace](https://github.com/Superalgos/DesktopApp/wiki/Workspace)
 * [Definitions](https://github.com/Superalgos/DesktopApp/wiki/Definitions)
 * [Interface](https://github.com/Superalgos/DesktopApp/wiki/Interface)
