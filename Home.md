@@ -4,7 +4,7 @@ The Superalgos Desktop App is the client application of the Superalgos Platform 
 
 The app's vocation is to become a comprehensive trading automation system. This is not a simple plug-and-play bot. It is a platform that allows designing and automating a wide variety of strategies, with great flexibility. 
 
-However, flexibility and fine user control over the way bots operate come at a cost: the learning curve required to tap into the app's full potential. 
+However, flexibility and fine user control come at a cost: the learning curve required to tap into the app's full potential. 
 
 That said, we do intend to make light use of the app as easy as possible, for instance, for loading existing strategies and trading live right off the bat, with minimal user input.
 
