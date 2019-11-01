@@ -8,7 +8,7 @@ A simulation is a visual representation over the charts of any of the forms of s
 * **Paper-trading:** testing over a live data feed, without placing orders at the exchange (orders are simulated);
 * **Forward testing:** testing over a live data feed, placing actual orders at the exchange for a fraction of the available balance.
 
-We will cover *forward testing* when we discuss live trading. For the time being, we will focus on the first two steps of the strategy testing process.
+We will cover *forward testing* when we discuss live trading. For the time being, we will focus on the first two steps of the strategy-testing process.
 
 As explained in the previous chapter, the trading engine is the bot that handles testing sessions and is controlled by a task and its corresponding task manager. 
 
