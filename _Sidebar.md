@@ -16,7 +16,7 @@
 
 # Charts
 
-* [Charts Overview](https://github.com/Superalgos/DesktopApp/wiki/Charts-Overview)
+* [Overview](https://github.com/Superalgos/DesktopApp/wiki/Charts-Overview)
 * [Layers panel](https://github.com/Superalgos/DesktopApp/wiki/Layers-Panel)
 * [Main elements](https://github.com/Superalgos/DesktopApp/wiki/Main-Elements)
 * [Navigation](https://github.com/Superalgos/DesktopApp/wiki/Navigation)
