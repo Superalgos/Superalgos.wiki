@@ -60,8 +60,8 @@
 
 * [My system gets slow](https://github.com/Superalgos/DesktopApp/wiki/My-System-Gets-Slow)
 * [On-screen errors and warnings](https://github.com/Superalgos/DesktopApp/wiki/On-Screen-Errors-and-Warnings)
-* Market data / indicators seem to be outdated
-* Reporting bugs
+* [Market data / indicators seem to be outdated](https://github.com/Superalgos/DesktopApp/wiki/Market-Data-or-Indicators-Seem-to-be-Outdated)
+* [Reporting bugs](https://github.com/Superalgos/DesktopApp/wiki/Reporting-Bugs)
 
 # Technical Overview
 
