@@ -66,7 +66,7 @@
 # Technical Overview
 
 * [Overview](https://github.com/Superalgos/DesktopApp/wiki/Technical-Overview)
-* How algorithms work
+* [How algorithms work](https://github.com/Superalgos/DesktopApp/wiki/How-Algorithms-Work)
 * Current bots dependencies
 * Outputs
 * Status reports
