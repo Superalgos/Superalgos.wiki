@@ -47,8 +47,8 @@
 * [Overview](https://github.com/Superalgos/DesktopApp/wiki/Live-Trading-Overview)
 * [Getting ready to trade live](https://github.com/Superalgos/DesktopApp/wiki/Getting-Ready-to-Trade-Live)
 * [Live trading process](https://github.com/Superalgos/DesktopApp/wiki/Live-Trading-Process)
-* [Live trading history layer]()
-* [Execution limitations]()
+* [Live trading history layer](https://github.com/Superalgos/DesktopApp/wiki/Live-Trading-History-Layer)
+* [Execution limitations](https://github.com/Superalgos/DesktopApp/wiki/Execution-Limitations)
 * [Multiple forward-testing or live-trading sessions within the same definition]()
 * [Poloniex API keys]()
 
