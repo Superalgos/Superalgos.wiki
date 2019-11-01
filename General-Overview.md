@@ -17,7 +17,7 @@ You may also use your keyboard as follows:
 
 [![Overview-03-Charts](https://user-images.githubusercontent.com/13994516/67267949-a79e3f00-f4b3-11e9-9c0b-0c4aecf2d37d.gif)](https://user-images.githubusercontent.com/13994516/67267949-a79e3f00-f4b3-11e9-9c0b-0c4aecf2d37d.gif)
 
-**The Designer** is the place where you will create. Think of the designer as your work space. This is where you will control every aspect of you data, your trading strategies and the overall behavior of the app in general.
+**The Designer** is the place where you will create. Think of the designer as your toolbox. This is where you will control every aspect of you data, your trading strategies and the overall behavior of the app in general.
 
 [![Overview-02-Workspace](https://user-images.githubusercontent.com/13994516/67267449-9d2f7580-f4b2-11e9-9ae8-1eb1355de07d.gif)](https://user-images.githubusercontent.com/13994516/67267449-9d2f7580-f4b2-11e9-9ae8-1eb1355de07d.gif)
 
