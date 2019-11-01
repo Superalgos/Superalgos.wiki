@@ -1,1 +1,3 @@
-<p style="text-align: center;">Learn more about the Superalgos Project.</p>
+[![Superalgos-logo-horz-xs](https://user-images.githubusercontent.com/13994516/68024591-cfa75280-fcaa-11e9-9ebe-3fcfb715f6bc.png)](https://superalgos.org/)
+
+* Learn more about the [Superalgos Project](https://superalgos.org/).
