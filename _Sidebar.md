@@ -54,7 +54,7 @@
 
 # Advanced Use
 
-* Working with multiple definitions
+* [Working with multiple definitions](https://github.com/Superalgos/DesktopApp/wiki/Working-with-Multiple-Definitions)
 
 # Troubleshooting
 
