@@ -1,6 +1,6 @@
 ## Welcome to the Superalgos Desktop App User's Guide
 
-The Superalgos Desktop App is the client application of the Superalgos Platform suite and provides a visual environment for developing and automating crypto-trading strategies.
+The Superalgos Desktop App is the client application of the Superalgos Platform suite and provides a visual environment for developing, testing and automating crypto-trading strategies.
 
 The app's vocation is to become a comprehensive trading automation system. This is not a simple plug-and-play bot. It is a platform that allows designing and automating a wide variety of strategies, with great flexibility. 
 
