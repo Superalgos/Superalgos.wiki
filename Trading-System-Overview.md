@@ -1,8 +1,12 @@
 ![trading-system](https://user-images.githubusercontent.com/13994516/63503987-de1a0680-c4d0-11e9-8503-9d3c92a1aa25.png)
 
-A *trading system* is a collection of strategies that conform to certain parameters. 
+A *trading system* is a collection of strategies that conform to certain *parameters*.
 
-> **TEMPORAL LIMITATION:** At present, only one trading system is allowed at a time per each definition. If you wish to have more than one trading system, then you will create a new definition to hold the new trading system.
+The trading system organizes the workflow to build strategies following the framework implemented by the _Superalgos Protocol_. If you are not familiar with the protocol, please read either of the following articles:
+
+* [Superalgos Protocol V0.1 - the Short Version, for Experienced Traders](https://medium.com/superalgos/superalgos-protocol-v0-1-the-short-version-for-experienced-traders-86c3fa43f1c0).
+
+* [Superalgos Protocol V0.1 - the Long Version, for Beginner Traders](https://medium.com/superalgos/superalgos-protocol-v0-1-the-long-version-for-beginner-traders-f293f1cc6c13).
 
 The one parameter that needs to be defined early on is the *base asset*, that is, the asset you wish to stand on when you are out of the market, with no open positions. We will review the rest of the trading system parameters later on.
 
@@ -27,3 +31,7 @@ Your Base Asset formula contains the following piece of code, which you may conf
 | initialBalance | the amount of capital you wish to allocate to the whole trading system. |
 | minimumBalance | when your overall balance combined (balanceAssetA + balanceAssetB) reaches this value, all trading stops; think of this a general safety switch. |
 | maximumBalance | a similar concept as the minimumBalance, but on the higher side of the _initialBalance_. |
+
+> **NOTE**: All strategies contained within a trading system share these parameters. In other words, all strategies within the same trading system have the same base asset, and share the initial balance.
+
+> **TEMPORAL LIMITATION:** At present, only one trading system is allowed at a time per each definition. If you wish to have more than one trading system, then you will create a new definition to hold the new trading system. This means that if you wish to have strategies with different base assets, you will need to create them within different trading systems, which will live in different definitions.
