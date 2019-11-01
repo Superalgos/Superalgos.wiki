@@ -44,7 +44,7 @@ Put in other words, events may be triggered in different circumstances, meaning 
 
 ### Comparison and Logical Operators
 
-To define _conditions_ you will use _statements_ using any of the [available variables](#available-variables) that describe what is happening with the market. Remember, _conditions_ need to evaluate either _true_ or _false_.
+To define _conditions_ you will use _statements_ using any of the [available variables](Comparison and Logical Operators) that describe what is happening with the market. Remember, _conditions_ need to evaluate either _true_ or _false_.
 
 To create such statements you will use comparison and logical operators:
 
