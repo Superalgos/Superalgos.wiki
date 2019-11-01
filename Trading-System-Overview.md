@@ -10,6 +10,8 @@ The trading system organizes the workflow to build strategies following the fram
 
 > **NOTE**: The articles above are instrumental in understanding the framework that will guide you through the process of creating strategies. The framework is not explained in this guide, therefore, we recommend you go through the article before starting working on your own strategies.
 
+## Parameters
+
 The one parameter that needs to be defined early on is the *base asset*, that is, the side of the market you wish to stand on when you are out of the trade, with no open positions. We will review the rest of the trading system parameters later on.
 
 | Parameters | Base Asset |
