@@ -44,12 +44,13 @@
 
 # Forward Testing and Live Trading
 
-* Getting started
-* Live trading process
-* Live trading history layer
-* Execution limitations
-* Multiple forward-testing or live-trading sessions within the same definition
-* Poloniex API keys
+* [Overview](https://github.com/Superalgos/DesktopApp/wiki/Live-Trading-Overview)
+* [Getting started]()
+* [Live trading process]()
+* [Live trading history layer]()
+* [Execution limitations]()
+* [Multiple forward-testing or live-trading sessions within the same definition]()
+* [Poloniex API keys]()
 
 # Advanced Use
 
