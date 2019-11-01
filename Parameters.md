@@ -6,7 +6,7 @@ Each testing session has its own set of parameters. This allows you to configure
 
 > **NOTE:** If any of these parameters are missing from the configuration of the testing session, the app's fallback mechanism will look for the parameters at the trading system level and use those settings instead.
 
-We covered the *Base Asset* parameter when explaining [trading systems](https://github.com/Superalgos/DesktopApp/wiki/Definitions#trading-system). Let's now review the rest.
+We covered the *Base Asset* parameter when explaining trading systems. Let's now review the rest.
 
 ## Topics
 
