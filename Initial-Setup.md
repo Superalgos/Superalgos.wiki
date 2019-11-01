@@ -1,3 +1,5 @@
+This *Getting Started Guide* will quickly show you the very basics of the app so that you can rapidly grasp the app's potential. It will take you through a sequence of instructions that you need to follow to download and install the app, run it for the first time, import an existing strategy and run your first backtest.
+
 ## Topics
 
 * [The quick version for experienced PC operators](#the-quick-version-for-experienced-pc-operators)
