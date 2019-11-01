@@ -75,3 +75,6 @@
 * [Outputs](https://github.com/Superalgos/DesktopApp/wiki/Outputs)
 * [Status reports](https://github.com/Superalgos/DesktopApp/wiki/Status-Reports)
 * [Logs](https://github.com/Superalgos/DesktopApp/wiki/Logs)
+
+___
+[<kbd>BACK TO TOP &#8593;</kbd>](#)
