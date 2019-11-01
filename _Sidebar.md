@@ -6,7 +6,7 @@
 
 # Getting Started
 
-* [Downloads and initial setup](https://github.com/Superalgos/DesktopApp/wiki/Downloads-and-Initial-Setup)
+* [**Downloads and initial setup**](https://github.com/Superalgos/DesktopApp/wiki/Downloads-and-Initial-Setup)
 * [Running the app](https://github.com/Superalgos/DesktopApp/wiki/Running-the-App)
 * [Running your first backtest](https://github.com/Superalgos/DesktopApp/wiki/Running-Your-First-Backtest)
 * [Upgrading your existing installation](https://github.com/Superalgos/DesktopApp/wiki/Upgrading-Your-Existing-Installation)
