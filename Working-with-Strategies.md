@@ -1,6 +1,13 @@
 ![strategy](https://user-images.githubusercontent.com/13994516/63512399-0d863e80-c4e4-11e9-9690-bacadc185a27.png)
 
-As the Superalgos Protocol indicates, the definition of strategies is done in stages: ```Trigger > Open > Manage > Close```. We will review each stage, one by one, but let's first discuss the common elements among them.
+As the Superalgos Protocol indicates, the definition of strategies is done in stages:
+
+* Trigger Stage
+* Open Stage
+* Manage Stage
+* Close Stage
+
+We will review each stage, one by one, but let's first discuss the common elements among them.
 
 Becoming familiar with the Superalgos Protocol will significantly increase your understanding of how to build strategies, so we highly recommend reading either of the following articles:
 
