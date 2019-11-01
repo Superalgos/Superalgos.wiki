@@ -46,7 +46,7 @@
 
 * [Overview](https://github.com/Superalgos/DesktopApp/wiki/Live-Trading-Overview)
 * [Getting ready to trade live](https://github.com/Superalgos/DesktopApp/wiki/Getting-Ready-to-Trade-Live)
-* [Live trading process]()
+* [Live trading process](https://github.com/Superalgos/DesktopApp/wiki/Live-Trading-Process)
 * [Live trading history layer]()
 * [Execution limitations]()
 * [Multiple forward-testing or live-trading sessions within the same definition]()
