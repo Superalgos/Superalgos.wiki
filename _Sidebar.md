@@ -59,7 +59,7 @@
 # Troubleshooting
 
 * [My system gets slow](https://github.com/Superalgos/DesktopApp/wiki/My-System-Gets-Slow)
-* On-screen errors and warnings
+* [On-screen errors and warnings](https://github.com/Superalgos/DesktopApp/wiki/On-Screen-Errors-and-Warnings)
 * Market data / indicators seem to be outdated
 * Reporting bugs
 
