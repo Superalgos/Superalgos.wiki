@@ -1,1 +1,1 @@
-<p style="text-align: center;">Learn more about the [Superalgos Project](https://superalgos.org/).</p>
+<p style="text-align: center;">Learn more about the Superalgos Project.</p>
