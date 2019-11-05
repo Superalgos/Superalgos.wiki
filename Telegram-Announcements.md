@@ -25,7 +25,7 @@ For your convenience, the following steps will guide you through the basic proce
 
 **1.** Go to Telegram and find the user [@BotFather](https://telegram.me/botfather), type and send ```/newbot```. BotFather will ask  you to pick a name for your bot. Once the name is set, it will respond with the token (a text string) to access the HTTP API. You will need this token at a later time.
 
-![image](https://user-images.githubusercontent.com/13994516/68197308-56657380-ffba-11e9-9f78-48c309e73b0a.png)
+![image](https://user-images.githubusercontent.com/13994516/68201429-0d192200-ffc2-11e9-9adc-c510b71e216a.png)
 
 **2.** Go to or create the desired Telegram group in which your bot will broadcast the announcement. Add both your bot and user [@myidbot](https://telegram.me/myidbot) to the group. Then type and send ```/getgroupid``` in the group. IDBot will answer with the group's ID. You will need this ID at a later time.
 
