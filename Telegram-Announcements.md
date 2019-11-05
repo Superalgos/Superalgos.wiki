@@ -36,7 +36,7 @@ For your convenience, the following steps will guide you through the basic proce
 
 **1.** Go to Telegram and find the user [@BotFather](https://telegram.me/botfather), type and send ```/newbot```. BotFather will ask  you to pick a name for your bot. Once the name is set, it will respond with the token (a text string) to access the HTTP API:
 
-![image](https://user-images.githubusercontent.com/13994516/68201429-0d192200-ffc2-11e9-9adc-c510b71e216a.png)
+[![image](https://user-images.githubusercontent.com/13994516/68201429-0d192200-ffc2-11e9-9adc-c510b71e216a.png)](https://user-images.githubusercontent.com/13994516/68201429-0d192200-ffc2-11e9-9adc-c510b71e216a.png)
 
 You will need this token at a later time.
 
@@ -57,7 +57,7 @@ For example:
 }
 ```
 
-![Telegram-bot-01-Create-in-app](https://user-images.githubusercontent.com/13994516/68231138-c09e0880-fffa-11e9-8ed2-b2fdcb76afe9.gif)
+[![Telegram-bot-01-Create-in-app](https://user-images.githubusercontent.com/13994516/68231138-c09e0880-fffa-11e9-8ed2-b2fdcb76afe9.gif)](https://user-images.githubusercontent.com/13994516/68231138-c09e0880-fffa-11e9-8ed2-b2fdcb76afe9.gif)
 
 The app now has everything it needs to communicate with your Telegram bot.
 
