@@ -6,6 +6,7 @@
 * [Create Your Announcements](#create-your-announcements)
   * [Plain Text](#plain-text)
   * [Dynamic Content](#dynamic-content)
+    * [Announcements on Stop and Take Profit Phases](#announcements-on-stop-and-take-profit-phases)
 * [Placing and Testing Announcements](#placing-and-testing-announcements)
 * [Finishing the Setup](#finishing-the-setup)
 
