@@ -1,3 +1,14 @@
+## Topics
+
+* [Overview](#overview)
+* [Setting Up a Telegram Bot and Telegram Group](#setting-up-a-telegram-bot-and-telegram-group)
+* [Setting Up the Telegram Bot in the App](#setting-up-the-telegram-bot-in-the-app)
+* [Create Your Announcements](#create-your-announcements)
+* [Plain Text](#plain-text)
+* [Dynamic Content](#dynamic-content)
+* [Placing and Testing Announcements](#placing-and-testing-announcements)
+* [Finishing the Setup](#finishing-the-setup)
+
 ## Overview
 
 The announcements feature allows users to set up notifications tied to specific events, and triggered once the events become active within a strategy. 
