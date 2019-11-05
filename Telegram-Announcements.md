@@ -1,6 +1,6 @@
 ## Overview
 
-The announcements feature allows users to set up notifications tied to specific events, as they become active within a strategy. 
+The announcements feature allows users to set up notifications tied to specific events, and triggered once the events become active within a strategy. 
 
 You may use this feature to stay informed about the actions of your own strategies while trading live, or to broadcast signals over a Telegram group while paper trading, for instance.
 
@@ -9,7 +9,7 @@ Supported events are:
 * Trigger-on event
 * Trigger-off event
 * Take position event
-* Stop and take profit change-of-phase event
+* Stop and take profit next-phase events
 
 The current implementation is based on broadcasting announcements via Telegram bots.
 
@@ -23,17 +23,19 @@ Telegram's documentation features the page [Bots: An introduction for developers
 
 For your convenience, the following steps will guide you through the basic process:
 
-**1.** Go to Telegram and find the user [@BotFather](https://telegram.me/botfather), type and send ```/newbot```. BotFather will ask  you to pick a name for your bot. Once the name is set, it will respond with the token (a text string) to access the HTTP API. You will need this token at a later time.
+**1.** Go to Telegram and find the user [@BotFather](https://telegram.me/botfather), type and send ```/newbot```. BotFather will ask  you to pick a name for your bot. Once the name is set, it will respond with the token (a text string) to access the HTTP API:
 
 ![image](https://user-images.githubusercontent.com/13994516/68201429-0d192200-ffc2-11e9-9adc-c510b71e216a.png)
 
-**2.** Go to or create the desired Telegram group in which your bot will broadcast the announcement. Add both your bot and user [@myidbot](https://telegram.me/myidbot) to the group. Then type and send ```/getgroupid``` in the group. IDBot will answer with the group's ID. You will need this ID at a later time.
+You will need this token at a later time.
+
+**2.** Go to or create the desired Telegram group in which your bot will broadcast announcements. Add both your bot and user [@myidbot](https://telegram.me/myidbot) to the group. Then type and send ```/getgroupid``` in the group. IDBot will answer with the group's ID. You will need this ID at a later time.
 
 ## Set Up Your Bot in the App
 
 **1.** You will set up you bot in a backtesting session, so that you may easily test the announcements. Go to any of your backtesting sessions and add the *Social Bot* element using the menu.
 
-**2.** On the Social Bots element, add a *Telegram Bot*, open the menu and click *Edit Telegram Bot*. Now replace the placeholder text with the actual botToken and chatId you got earlier:
+**2.** On the Social Bots menu click add a *Telegram Bot*, open the menu and click *Edit Telegram Bot*. Now replace the placeholder text with the actual *botToken* and *chatId* you got earlier:
 
 For example:
 
@@ -50,7 +52,7 @@ The app now has everything it needs to communicate with your Telegram bot.
 
 You will create an original announcement by clicking *Add Announcement* on the Telegram bot menu.
 
-There are two different ways in which you can customize announcement:
+There are two different ways in which you can customize announcements:
 
 * Plain text
 * Dynamic content
@@ -63,7 +65,7 @@ For example:
 
 ```
 { 
-"text": "Bull run rider has triggered!",
+"text": "**Bull run rider has triggered!**",
 "botType": "Telegram Bot",
 "botId": "1a3d3416-3691-36a1-a885-c1e99c66d57b"
 }
@@ -73,7 +75,7 @@ Or...
 
 ```
 { 
-"text": "Bull run rider is taking a position!",
+"text": "**Bull run rider is taking a position!**",
 "botType": "Telegram Bot",
 "botId": "1a3d3416-3691-36a1-a885-c1e99c66d57b"
 }
@@ -85,7 +87,7 @@ Remember you may set up announcements for any of the events listed in the [Overv
 
 To broadcast more elaborate messages that may include any of the [available variables](https://github.com/Superalgos/DesktopApp/wiki/Available-Variables), use the announcement menu to *Add Formula*.
 
-The typical set up for a fluid message consists in building a string by alternating "text between double quotes" with variables, separating them with plus signs.
+The typical set up for a fluid message consists in building a string by alternating "text between double quotes" with variables, separating them with plus signs (+).
 
 For example, a typical announcement formula for the take position event may look like this:
 
