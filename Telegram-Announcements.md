@@ -31,7 +31,7 @@ You will need this token at a later time.
 
 **2.** Go to or create the desired Telegram group in which your bot will broadcast announcements. Add both your bot and user [@myidbot](https://telegram.me/myidbot) to the group. Then type and send ```/getgroupid``` in the group. IDBot will answer with the group's ID. You will need this ID at a later time.
 
-## Set Up Your Bot in the App
+## Setting Up the Telegram Bot in the App
 
 **1.** You will set up you bot in a backtesting session, so that you may easily test the announcements. Go to any of your backtesting sessions and add the *Social Bot* element using the menu.
 
@@ -52,6 +52,8 @@ The app now has everything it needs to communicate with your Telegram bot.
 
 You will create an original announcement by clicking *Add Announcement* on the Telegram bot menu.
 
+> **NOTE:** You may create as many announcements as you wish. Each announcement carries the ID of the Telegram Bot element in which it is created. This means you can have multiple Telegram Bots with any number of announcements each.
+
 There are two different ways in which you can customize announcements:
 
 * Plain text
@@ -65,7 +67,7 @@ For example:
 
 ```
 { 
-"text": "**Bull run rider has triggered!**",
+"text": "Bull run rider has triggered!",
 "botType": "Telegram Bot",
 "botId": "1a3d3416-3691-36a1-a885-c1e99c66d57b"
 }
@@ -75,7 +77,7 @@ Or...
 
 ```
 { 
-"text": "**Bull run rider is taking a position!**",
+"text": "Bull run rider is taking a position!",
 "botType": "Telegram Bot",
 "botId": "1a3d3416-3691-36a1-a885-c1e99c66d57b"
 }
@@ -100,5 +102,21 @@ For example, a typical announcement formula for the take position event may look
 ```
 Selling BTC at $9703, with stop at $9896 and TP target at $9115
 ```
+
+## Placing and Testing Announcements
+
+Every announcement you create needs to be attached to the event it is intended for. You will detach the announcement from the Telegram Bot element, drag it to the vicinity of the target event, and attach it to the event.
+
+If you prefer, instead of dragging the announcement across the workspace which may be inconvenient, you may simply back it up and drop a copy right next to the target event.
+
+It's now time to test your set up. Run your backtesting session and you should start seeing the announcement in the corresponding Telegram group.
+
+## Finishing the Set Up
+
+It is unlikely that you will want to use the announcements feature from within a backtesting session. A more llikely scenario is you will want to use it with a paper-trading session (to generate signals) or from you actual live trading session, to monitor de activity of your strategy.
+
+All you need to do to finish your set up is detach the Social Bot element from the backtesting session where it originated, and attach it to the session you wish to use. Make sure the corresponding tasks are stopped before detaching and attaching it.
+
+That's it!
 
 
