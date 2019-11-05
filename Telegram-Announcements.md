@@ -2,7 +2,7 @@
 
 The announcements feature allows users to set up notifications tied to specific events, and triggered once the events become active within a strategy. 
 
-You may use this feature to stay informed about the actions of your own strategies while trading live, or to broadcast signals over a Telegram group while paper trading, for instance.
+You may use this feature to stay informed about the actions of your strategies while trading live, or to broadcast signals over a Telegram group while paper trading, for instance.
 
 Supported events are:
 
@@ -13,7 +13,7 @@ Supported events are:
 
 The current implementation is based on broadcasting announcements via Telegram bots.
 
-The app uses Telegram's bots API to interact with a Telegram bot you will create. The bot will be added as a user in the Telegram group of your choice in which it will deliver the announcements as per the configuration you will setup in the app.
+The app uses Telegram's bots API to interact with a Telegram bot you will create. The bot will be added as a user in the Telegram group of your choice in which it will deliver the announcements as per the configuration you will set up in the app.
 
 Announcements may be triggered within any of the running modes available, including backtesting, paper trading, forward-testing, and live trading.
 
@@ -33,7 +33,7 @@ You will need this token at a later time.
 
 ## Setting Up the Telegram Bot in the App
 
-**1.** You will set up you bot in a backtesting session, so that you may easily test the announcements. Go to any of your backtesting sessions and add the *Social Bot* element using the menu.
+**1.** You will set up your bot in a backtesting session, so that you may easily test the announcements. Go to any of your backtesting sessions and add the *Social Bot* element using the menu.
 
 **2.** On the Social Bots menu click add a *Telegram Bot*, open the menu and click *Edit Telegram Bot*. Now replace the placeholder text with the actual *botToken* and *chatId* you got earlier:
 
@@ -89,7 +89,7 @@ Remember you may set up announcements for any of the events listed in the [Overv
 
 To broadcast more elaborate messages that may include any of the [available variables](https://github.com/Superalgos/DesktopApp/wiki/Available-Variables), use the announcement menu to *Add Formula*.
 
-The typical set up for a fluid message consists in building a string by alternating "text between double quotes" with variables, separating them with plus signs (+).
+The typical set up for a fluid message consists of building a string by alternating "text between double quotes" with variables, separating them with plus signs (+).
 
 For example, a typical announcement formula for the take position event may look like this:
 
@@ -111,9 +111,9 @@ If you prefer, instead of dragging the announcement across the workspace which m
 
 It's now time to test your set up. Run your backtesting session and you should start seeing the announcement in the corresponding Telegram group.
 
-## Finishing the Set Up
+## Finishing the Setup
 
-It is unlikely that you will want to use the announcements feature from within a backtesting session. A more llikely scenario is you will want to use it with a paper-trading session (to generate signals) or from you actual live trading session, to monitor de activity of your strategy.
+It is unlikely that you will want to use the announcements feature from within a backtesting session. A more likely scenario is you will want to use it with a paper-trading session (to generate signals) or from your live trading session, to monitor the activity of your strategy.
 
 All you need to do to finish your set up is detach the Social Bot element from the backtesting session where it originated, and attach it to the session you wish to use. Make sure the corresponding tasks are stopped before detaching and attaching it.
 
