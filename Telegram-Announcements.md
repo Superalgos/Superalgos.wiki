@@ -57,6 +57,8 @@ For example:
 }
 ```
 
+![Telegram-bot-01-Create-in-app](https://user-images.githubusercontent.com/13994516/68231138-c09e0880-fffa-11e9-8ed2-b2fdcb76afe9.gif)
+
 The app now has everything it needs to communicate with your Telegram bot.
 
 ## Create Your Announcements
