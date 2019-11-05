@@ -39,8 +39,12 @@ For example:
 
 ```
 { 
-"botToken": "927642627:2B1QkNX2620C2B1ZTp9gohUV04YKtJrQ2t4",
+"botToken": "927642627:2B1QkNX2620C2B1ZTp9JrQUV04YKtJrQ2t4",
 "chatId":-388158765
 }
 ```
+
+The app now has everything it needs to communicate with your Telegram bot.
+
+## Create Your Announcements
 
