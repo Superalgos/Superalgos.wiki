@@ -74,7 +74,7 @@ There are two different ways in which you can customize announcements:
 
 ### Plain Text
 
-To set a plain text announcement, click *Edit Announcement* on the announcement menu and customize the filed *text*.
+To set a plain text announcement, click *Edit Announcement* on the announcement menu and customize the field *text*.
 
 For example:
 
@@ -100,9 +100,9 @@ Remember you may set up announcements for any of the events listed in the [Overv
 
 ### Dynamic Content
 
-To broadcast more elaborate messages that may include any of the [available variables](https://github.com/Superalgos/DesktopApp/wiki/Available-Variables), use the announcement menu to *Add Formula*.
+To broadcast more elaborate messages that may include dynamic values of any of the [available variables](https://github.com/Superalgos/DesktopApp/wiki/Available-Variables), use the announcement menu to *Add Formula*.
 
-The typical set up for a fluid message consists of building a string by alternating "text between double quotes" with variables, separating them with plus signs (+).
+The typical set up for a dynamic message consists of building a string by alternating "text between double quotes" with variables, separating them with plus signs (+).
 
 For example, a typical announcement formula for the take position event may look like this:
 
@@ -121,6 +121,8 @@ Selling BTC at $9703, with stop at $9896 and TP target at $9115
 Every announcement you create needs to be attached to the event it is intended for. You will detach the announcement from the Telegram Bot element, drag it to the vicinity of the target event, and attach it to the event.
 
 If you prefer, instead of dragging the announcement across the workspace which may be inconvenient, you may simply back it up and drop a copy right next to the target event.
+
+![Telegram-bot-02-Place-announcement](https://user-images.githubusercontent.com/13994516/68232209-e1fff400-fffc-11e9-8dd6-5866cf9f2d0d.gif)
 
 It's now time to test your set up. Run your backtesting session and you should start seeing the announcement in the corresponding Telegram group.
 
