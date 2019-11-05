@@ -48,3 +48,55 @@ The app now has everything it needs to communicate with your Telegram bot.
 
 ## Create Your Announcements
 
+You will create an original announcement by clicking *Add Announcement* on the Telegram bot menu.
+
+There are two different ways in which you can customize announcement:
+
+* Plain text
+* Dynamic content
+
+### Plain Text
+
+To set a plain text announcement, click *Edit Announcement* on the announcement menu and customize the filed *text*.
+
+For example:
+
+```
+{ 
+"text": "Bull run rider has triggered!",
+"botType": "Telegram Bot",
+"botId": "1a3d3416-3691-36a1-a885-c1e99c66d57b"
+}
+```
+
+Or...
+
+```
+{ 
+"text": "Bull run rider is taking a position!",
+"botType": "Telegram Bot",
+"botId": "1a3d3416-3691-36a1-a885-c1e99c66d57b"
+}
+```
+
+Remember you may set up announcements for any of the events listed in the [Overview](#overview) section above.
+
+### Dynamic Content
+
+To broadcast more elaborate messages that may include any of the [available variables](https://github.com/Superalgos/DesktopApp/wiki/Available-Variables), use the announcement menu to *Add Formula*.
+
+The typical set up for a fluid message consists in building a string by alternating "text between double quotes" with variables, separating them with plus signs.
+
+For example, a typical announcement formula for the take position event may look like this:
+
+```
+"Selling BTC at $" + candle.close.toFixed(0) + ", with stop at $" + stopLoss.toFixed(0) + " and TP target at $" +  takeProfit.toFixed(0)
+```
+
+```.toFixed(0)``` rounds the number to zero decimal places. The above formula would result in something like:
+
+```
+Selling BTC at $9703, with stop at $9896 and TP target at $9115
+```
+
+
