@@ -36,7 +36,7 @@ For your convenience, the following steps will guide you through the basic proce
 
 **1.** Go to Telegram and find the user [@BotFather](https://telegram.me/botfather), type and send ```/newbot```. BotFather will ask  you to pick a name for your bot. Once the name is set, it will respond with the token (a text string) to access the HTTP API:
 
-[![image](https://user-images.githubusercontent.com/13994516/68201429-0d192200-ffc2-11e9-9adc-c510b71e216a.png)](https://user-images.githubusercontent.com/13994516/68201429-0d192200-ffc2-11e9-9adc-c510b71e216a.png)
+![image](https://user-images.githubusercontent.com/13994516/68201429-0d192200-ffc2-11e9-9adc-c510b71e216a.png)
 
 You will need this token at a later time.
 
@@ -122,7 +122,7 @@ Every announcement you create needs to be attached to the event it is intended f
 
 If you prefer, instead of dragging the announcement across the workspace which may be inconvenient, you may simply back it up and drop a copy right next to the target event.
 
-![Telegram-bot-02-Place-announcement](https://user-images.githubusercontent.com/13994516/68232209-e1fff400-fffc-11e9-8dd6-5866cf9f2d0d.gif)
+[![Telegram-bot-02-Place-announcement](https://user-images.githubusercontent.com/13994516/68232209-e1fff400-fffc-11e9-8dd6-5866cf9f2d0d.gif)](https://user-images.githubusercontent.com/13994516/68232209-e1fff400-fffc-11e9-8dd6-5866cf9f2d0d.gif)
 
 It's now time to test your set up. Run your backtesting session and you should start seeing the announcement in the corresponding Telegram group.
 
