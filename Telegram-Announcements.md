@@ -22,6 +22,8 @@ Supported events are:
 * Take position event
 * Stop and take profit next-phase events
 
+> **NOTE:** In addition, you can implement announcements at the level of stop and take profit *phases*, a particular case that shall be discussed later on.
+
 The current implementation is based on broadcasting announcements via Telegram bots.
 
 The app uses Telegram's bots API to interact with a Telegram bot you will create. The bot will be added as a user in the Telegram group of your choice in which it will deliver the announcements as per the configuration you will set up in the app.
@@ -114,6 +116,28 @@ For example, a typical announcement formula for the take position event may look
 
 ```
 Selling BTC at $9703, with stop at $9896 and TP target at $9115
+```
+> **NOTE:** If your formula is valid, the app will ignore the plain text version you may have set up. If for any reason the formula results in an error, then the plain text version will be used.
+
+#### Announcements on Stop and Take Profit Phases
+
+We mentioned earlier that—beyond events—you may also implement announcements at the level of a stop or take profit phase.
+
+In such cases, the announcement is triggered every time the value of the underlying variable changes. This is an important difference, as you will likely be using dynamic formulas for your stop and take profit phases, and the value may change at every candle.
+
+This could result in too many announcements being generated in relatively short intervals.
+
+You may use the ```valueVariation``` parameter to filter out announcements until a certain threshold is achieved. The value you enter will set the percentage of variation that needs to occur before a new announcement is broadcasted.
+
+For instance, ```"valueVariation": 0.5``` means a new announcement will be broadcasted every time the value of the underlying variable changes by 0.5%.
+
+```
+{ 
+"text": "Write here what you want to announce.",
+"botType": "Telegram Bot",
+"botId": "1a3d3416-3691-4b1e-a885-a4ed9c66d57b",
+"valueVariantion": 0.5
+}
 ```
 
 ## Placing and Testing Announcements
