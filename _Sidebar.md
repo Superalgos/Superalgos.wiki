@@ -1,5 +1,6 @@
 # Before You Begin
 
+* [Welcome Message](https://github.com/Superalgos/DesktopApp/wiki#welcome-to-the-superalgos-desktop-app-users-guide)
 * [Setting the right expectations](https://github.com/Superalgos/DesktopApp/wiki/Setting-the-Right-Expectations)
 * [Motivation](https://github.com/Superalgos/DesktopApp/wiki/Motivation)
 * [System requirements](https://github.com/Superalgos/DesktopApp/wiki/System-Requirements)
