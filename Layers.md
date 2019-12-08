@@ -1,5 +1,3 @@
-The Superalgos Desktop App is an open system, meaning anyone can build layers for the Charts. So far—with our current limited manpower—we have created several indicator layers described below, along with a few simulation and execution layers described elsewhere.
-
 ## Topics
 
 * [Indicator Layers](#indicator-layers)
@@ -11,6 +9,8 @@ The Superalgos Desktop App is an open system, meaning anyone can build layers fo
   * [Percentage Bandwidth](#percentage-bandwidth)
   * [Bollinger Channels](#bollinger-channels)
   * [Bollinger Sub-Channels](#bollinger-sub-channels)
+* [Pending Layers](#pending-layers)
+* [Simulation Layers](#simulation-layers)
 
 ## Indicator Layers
 
@@ -28,7 +28,7 @@ We innovated a bit placing the buy volume at the bottom (in green), and the sell
 
 ### Candle Stairs Patterns
 
-This is an unusual pattern proving any data set may be plotted on the charts (and by extension, that anything can be added to the system). A Stair Pattern is defined as a set of candles going in the same direction, either up or down. You can think of these patterns as "Candle Channels", as they represent channels with an up or down direction based on underlying candles direction.
+This is an unusual pattern proving any dataset may be plotted on the charts (and by extension, that anything can be added to the system). A Stair Pattern is defined as a set of candles going in the same direction, either up or down. You can think of these patterns as "Candle Channels", as they represent channels with an up or down direction based on underlying candles direction.
 
 [![Charts-05-Layers-Candle-Stairs](https://user-images.githubusercontent.com/13994516/67270464-05815580-f4b9-11e9-8a8d-7d18b8c470d7.gif)](https://user-images.githubusercontent.com/13994516/67270464-05815580-f4b9-11e9-8a8d-7d18b8c470d7.gif)
 
@@ -65,3 +65,11 @@ This is a non-standard indicator derived from the Bollinger Bands. These types o
 If we consider that one Bollinger Channel can have sub-channels in the same direction (up or down) but different slopes, then we get to the concept of Bollinger Sub-Channels. The most important property of a sub-channel is its slope. The possible values are Side, Gentle, Medium, High and Extreme. With this information, a trading bot could easily ask if it is in a sub-channel with a certain slope and for how many periods. The slope or inclination of the moving average may be an indication of momentum.
 
 [![Charts-11-Bollinger-SubChannels](https://user-images.githubusercontent.com/13994516/67271114-34e49200-f4ba-11e9-90c8-77623de1dd04.gif)](https://user-images.githubusercontent.com/13994516/67271114-34e49200-f4ba-11e9-90c8-77623de1dd04.gif)
+
+## Pending Layers
+
+Elsewhere in this User Manual, you will find references to indicators that do not appear in the above list. The reason for this is that those indicators have no plotter to represent them graphically over the charts. The functionality to build plotters is currently being developed, therefore, the corresponding layers will become available soon.
+
+## Simulation Layers
+
+Simulation layers are those resulting from the graphic representation of strategies' actions, and are explained further down this User Manual, when discussing [Simulation layers](Simulation-Layers) and the [Live trading history layer](Live-Trading-History-Layer).

@@ -1,4 +1,6 @@
-Each bot keeps its own set of log files, stored under a similar folder structure as bot's Output and Reports. The difference is that the Log-Files folder is at the root level of the release folder, instead of being inside Data-Storage:
+If you are a technical person, you may be interested in consuting the logs of the different bots that run in the platform.
+
+Each bot keeps its own set of execution log files, stored under a similar folder structure as bot's Output and Reports. The difference is that the Log-Files folder is at the root level of the release folder, instead of being inside Data-Storage:
 
 ```
 \Log-Files\AAMasters\AAMasters
@@ -9,4 +11,4 @@ Each folder may contain more than one file. Lighter files tend to include data a
 
 [![Technical-Logs](https://user-images.githubusercontent.com/13994516/63350228-4f38ad00-c35d-11e9-8074-bdd73ac68bd8.gif)](https://user-images.githubusercontent.com/13994516/63350228-4f38ad00-c35d-11e9-8074-bdd73ac68bd8.gif)
 
-> **NOTE:** The same considerations as explained for the [Trading Engine Output](#trading-engine-output) apply for trading engine storage of logs.
+> **NOTE:** The same considerations as explained for the [Trading Bot Output](#trading-bot-output) apply for trading bot storage of logs.
