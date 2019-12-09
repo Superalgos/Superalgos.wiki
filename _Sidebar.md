@@ -1,4 +1,5 @@
-<details><summary><b>Not sure if this is the right platform for you?</b></br> Click to learn what to expect before you install.</summary>
+<details><summary><b>Not sure if this is the right platform for you?</b></br>
+Click to learn what to expect before you install.</summary>
 
 * [What to expect](What-to-Expect)
 * [System requirements](System-Requirements)
