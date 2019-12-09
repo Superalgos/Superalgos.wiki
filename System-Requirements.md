@@ -6,7 +6,7 @@ The hardware setup recommended for actively using the platform, designing strate
 
 **Processing power is the key for comfortable operation.**
 
-The following recommendations may make your life easier using this pre-release in alpha stage:
+The following recommendations may make your life easier using this pre-release in beta stage:
 
 * **We highly recommend you use Chrome to run the platform** so that you have a similar environment as developers in case you need help. We are not testing on any other browsers and it is a well-known fact that browsers do behave differently. 
 
