@@ -1,4 +1,4 @@
-<details><summary><b>Not sure if this is the right platform for you? Click to learn what to expect before you install.</b></summary>
+<details><summary><b>Not sure if this is the right platform for you?</b></br> Click to learn what to expect before you install.</summary>
 
 * [What to expect](What-to-Expect)
 * [System requirements](System-Requirements)
@@ -84,13 +84,13 @@ Learn how to build your own strategies or improve existing ones.
 * [Reporting bugs](Reporting-Bugs)
 * [Consulting logs](Consulting-Logs)
 
-# Mastering Data
+# Data Mining
 
 Learn how to build indicators and produce added-value datasets, the key to increasing intelligence.
 
 ### Conceptual Framework
 
-* [Overview](Mastering-Data-Overview)
+* [Overview](Data-Mining-Overview)
 * [Bots](Bots)
 * [Anatomy of an indicator](Anatomy-of-an-Indicator)
   * [Process definition](Process-Definition)
