@@ -12,6 +12,8 @@ If you have a version of the Superalgos Platform and wish to upgrade to a new ve
 
 > **WARNING**: Always beware of what random people may post in open Telegram groups or forums. Patches and releases will always be made available at the [Releases page](https://github.com/Superalgos/Platform/releases) of this repository only.
 
-**5.** Extract/unpack the contents of the ZIP file directly into the ```Superalgos Platform``` folder. That's it. You are up and running with the new version. Simply start the platform the same way you always do unless new instructions become available in this User Manual.
+**5.** Extract/unpack the contents of the ZIP file directly into the ```Superalgos Platform``` folder. That's it. You are up and running with the new version. Simply start the platform the same way you always do unless new instructions become available in this User Manual. 
 
-**6.** Occasionally, the new version of the platform may introduce changes that may require you to update your existing strategies. If that is the case, the announcement of the new release should explain how to proceed with your existing strategies.
+**6.** Once the platform loads in your browser window and before you start working or import a new workspace, hit <kbd>Ctrl or &#8984;</kbd> + <kbd>Shift</kbd> + <kbd>R</kbd> to perform a *hard reload*. This ensures all scripts are properly updated in your browser's cache.
+
+**7.** Occasionally, the new version of the platform may introduce changes that may require you to update your existing strategies. If that is the case, the announcement of the new release should explain how to proceed with your existing strategies.
