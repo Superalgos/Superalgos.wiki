@@ -6,9 +6,9 @@ We will dive into Paula and Chris—two of the indicators that ship with the pla
 | :---: | :---: | :---: |
 | ![team](https://user-images.githubusercontent.com/13994516/70050816-24066080-15d0-11ea-83c4-f16b71007ecb.png) | ![bot-indicator](https://user-images.githubusercontent.com/13994516/67079733-000fcc80-f194-11e9-98d7-3426dd956d65.png) | ![bot-indicator](https://user-images.githubusercontent.com/13994516/67079733-000fcc80-f194-11e9-98d7-3426dd956d65.png) |
 
-It is highly recommended that you follow this exploration directly on the platform, so that you may clearly see the relationship among elements and play with the hierachy as we advance. 
+It is highly recommended that you follow this exploration directly on the platform, so that you may clearly see the relationship among nodes and play with the hierachy as we advance. 
 
-Paula and Chris are child elements of the Masters Team hierarchy. 
+Paula and Chris are offspring nodes of the Masters Team hierarchy. 
 
 To find the Masters team, hit <kbd>Ctrl or &#8984;</kbd> + <kbd>Alt</kbd> + <kbd>M</kbd> (*M* for *Masters*) and click ![plus](https://user-images.githubusercontent.com/13994516/70042962-121cc180-15c0-11ea-8322-018f78524f39.PNG) on the menu. 
 
@@ -30,7 +30,7 @@ We established earlier that bots run *processes* which create *products*. As suc
 
 [![image](https://user-images.githubusercontent.com/13994516/68942711-8cb8a500-07a9-11ea-9e87-8fac12e3a143.png)](https://user-images.githubusercontent.com/13994516/68942711-8cb8a500-07a9-11ea-9e87-8fac12e3a143.png)
 
-> **NOTE:** When we analyze the way in which elements are represented within a hierarchy, it may be important to note the *order* in which they are displayed around its parent object. In this case, the first child element of Paula is the Multi-Period-Market Process Definition, as it is the first in the clock-wise direction from the line connecting Paula to its parent element, the Masters Team. In most cases, the order of elements around its parent determine the order of execution, or the order in which elements are computed in whatever process is involved.
+> **NOTE:** When we analyze the way in which nodes are represented within a hierarchy, it may be important to note the *order* in which they are displayed around its parent object. In this case, the first child node of Paula is the Multi-Period-Market Process Definition, as it is the first in the clock-wise direction from the line chaining Paula to its parent node, the Masters Team. In most cases, the order of nodes around its parent determine the order of execution, or the order in which nodes are computed in whatever process is involved.
 
 An indicator may have several several processes and several products. In the case of Paula, she has two processes and four products.
 

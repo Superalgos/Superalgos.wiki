@@ -9,10 +9,13 @@
   * [Percentage Bandwidth](#percentage-bandwidth)
   * [Bollinger Channels](#bollinger-channels)
   * [Bollinger Sub-Channels](#bollinger-sub-channels)
-* [Pending Layers](#pending-layers)
+* [Indicators not included in the data release](#indicators-not-included-in-the-data-release)
+  * [Relative strength index (rsi 14)](#relative-strength-index-(rsi-14))
+  * [Simple moving average (sma)](#simple-moving-average-(sma))
+  * [Exponential moving average (ema)](#exponential-moving-average-(ema))
 * [Simulation Layers](#simulation-layers)
 
-## Indicator Layers
+## Indicators Included in the Data Release
 
 ### Candles
 
@@ -66,9 +69,45 @@ If we consider that one Bollinger Channel can have sub-channels in the same dire
 
 [![Charts-11-Bollinger-SubChannels](https://user-images.githubusercontent.com/13994516/67271114-34e49200-f4ba-11e9-90c8-77623de1dd04.gif)](https://user-images.githubusercontent.com/13994516/67271114-34e49200-f4ba-11e9-90c8-77623de1dd04.gif)
 
-## Pending Layers
+## Indicators Not Included in the Data Release
 
-Elsewhere in this User Manual, you will find references to indicators that do not appear in the above list. The reason for this is that those indicators have no plotter to represent them graphically over the charts. The functionality to build plotters is currently being developed, therefore, the corresponding layers will become available soon.
+**The following list of indicators are not included in the data release, therefore, they will show nothing when you switch the corresponding layer on, until you get the appropriate bots to calculate the data.**
+
+To learn how to get ready to use these indicators, please refer to the [Using indicators not included in the data release](Using-Indicators-Not-Included-in-the-Data-Release) page.
+
+Most of the indicators listed here come with several *products*, each with different settings for the said indicator. To learn all the details, check the [Indicators not included in the data release](Indicators-Not-Included-in-the-Data-Release) page under the *Writing Conditions & Formulas* section of this User Manual.
+
+### Relative Strength Index (RSI 14)
+
+[According to Investopedia](https://www.investopedia.com/terms/r/rsi.asp), "The relative strength index (RSI) is a momentum indicator that measures the magnitude of recent price changes to evaluate overbought or oversold conditions in the price of a stock or other asset. The RSI is displayed as an oscillator (a line graph that moves between two extremes) and can have a reading from 0 to 100."
+
+[![Layers-04-RSI](https://user-images.githubusercontent.com/13994516/71260426-2213ff80-233b-11ea-8a1f-447e00da3ec7.gif)](https://user-images.githubusercontent.com/13994516/71260426-2213ff80-233b-11ea-8a1f-447e00da3ec7.gif)
+
+The chart for this indicator shows the RSI oscillating in a scale ranging from 0 at the bottom to 100 at the top. The bottom section of the chart shows a blue background covering the range from 0 to 20, also marked by a dotted line. When the RSI value falls below the 20 mark, the RSI line turns red, for easier viasualization. Also in the bottom section, there is a second dotted line signaling the 30 mark.
+
+The equivalent (although reversed) effect is featured on the top half of the charts, with dotted lines signaling the 70 and 80 levels, and a blue background above 80.
+
+There is also a dotted line at the 50 mark, signaling the median of the chart.
+
+For the time being, the chart is fixed on the screen and the user may not move it.
+
+### Simple Moving Average (SMA)
+
+[According to Investopedia](https://www.investopedia.com/terms/e/ema.asp), "A simple moving average (SMA) is an arithmetic moving average calculated by adding recent closing prices and then dividing that by the number of time periods in the calculation average. Short-term averages respond quickly to changes in the price of the underlying asset, while long-term averages are slow to react."
+
+[![Layers-01-SMA](https://user-images.githubusercontent.com/13994516/71260423-217b6900-233b-11ea-9229-d838f8a071da.gif)](https://user-images.githubusercontent.com/13994516/71260423-217b6900-233b-11ea-9229-d838f8a071da.gif)
+
+You will find several layers with different settings for SMAs, calculated on different periods. Each layer corresponds to a *product* made available by the indicator.
+
+The information panel shows the numeric value for each SMA in the layer, in ascending order (i.e. SMA 20, SMA 50, SMA 100, etc.).
+
+### Exponential Moving Average (EMA)
+
+[According to Investopedia](https://www.investopedia.com/terms/e/ema.asp), "An exponential moving average (EMA) is a type of moving average (MA) that places a greater weight and significance on the most recent data points. The exponential moving average is also referred to as the exponentially weighted moving average. An exponentially weighted moving average reacts more significantly to recent price changes than a simple moving average (SMA), which applies an equal weight to all observations in the period."
+
+[![Layers-02-EMA](https://user-images.githubusercontent.com/13994516/71260424-217b6900-233b-11ea-830d-e445a01aca65.gif)](https://user-images.githubusercontent.com/13994516/71260424-217b6900-233b-11ea-830d-e445a01aca65.gif)
+
+The same explanations offered for SMAs apply to EMAs.
 
 ## Simulation Layers
 

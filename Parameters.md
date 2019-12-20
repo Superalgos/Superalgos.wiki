@@ -43,7 +43,7 @@ To illustrate how fees affect your bottom line, take a look at the image below.
 
 The trade hits the take profit target above the Position Rate level, however, due to fees, the trade has a negative 0.32% ROI.
 
-> **NOTE:** If the *Fee Structure* parameter is left empty or disconnected both from your testing session and your Trading System, fees will not be computed during simulations.
+> **NOTE:** If the *Fee Structure* parameter is left empty or detached both from your testing session and your Trading System, fees will not be computed during simulations.
 
 ## Slippage
 
@@ -69,7 +69,7 @@ The number you enter is applied as a percentage of the price of the order and ad
 
 The result of slippage in simulations is taken into account by the graphic representation of each trade created by the Simulation Trades layer.
 
-> **NOTE:** If the *Slippage* parameter is left empty or disconnected both from your testing session and your Trading System, slippage will not be computed during simulations.
+> **NOTE:** If the *Slippage* parameter is left empty or detached both from your testing session and your Trading System, slippage will not be computed during simulations.
 
 ## Datetime Range
 
@@ -112,6 +112,12 @@ Paper trading sessions only require a *finalDatetime*. If you do not set one eit
 
 Testing sessions run in the time period specified in this parameter. 
 
+```js
+{
+"value": "01-min"
+}
+```
+
 Available options at the sub-hour level are:
 
 ```
@@ -139,3 +145,7 @@ Available options at larger time periods are:
 12-hs
 24-hs
 ```
+
+In the context of backtesting sessions, what time period you decide to run the session on depends on the strategies being tested. If strategies make decisiones based on the 1 hour candle and above, then ```01-hs``` may be the best choice. However, if decisions are influenced by sub-hour candles then you should match the time periods accordingly.
+
+>**NOTE:** In the context of live sessions, that is, paper trading, forward testing and live trading, you should run the session on the ```01-min``` time period so that the trading bot reacts fast when the price tags the take profit or stop loss targets.

@@ -1,4 +1,4 @@
-## In Windows Systems
+## On Windows Systems
 
 Use the executable file to run the platform:
 
@@ -6,7 +6,7 @@ Go to the ```Superalgos Platform``` folder and double click on ```Superalgos.exe
 
 > **NOTE FOR DEVELOPERS:** Instead of using the executable file to run the platform, you may want to use ```node run``` from within the root ```Superalgos Platform``` folder, to run on your full Node Js installation.
 
-## In other systems (Mac, Linux, etc.)
+## On All Systems (Mac OS, Linux, etc., and Windows too)
 
 Download and install Node JS:
 
@@ -26,7 +26,7 @@ Also, your browser should load the platform and show the following screen:
 
 [![Getting-Started-Guide-01-Platform-Launch](https://user-images.githubusercontent.com/13994516/67231207-2907ba00-f43f-11e9-83e8-e36cc844b0eb.gif)](https://user-images.githubusercontent.com/13994516/67231207-2907ba00-f43f-11e9-83e8-e36cc844b0eb.gif)
 
-The platform will load on your default browser. You should either [set Chrome as your default browser](https://support.google.com/chrome/answer/95417?co=GENIE.Platform%3DDesktop&hl=en) before executing the file or simply close the non-Chrome browser, open Chrome and go to http://localhost:1337/.
+The platform will load on your default browser. You should either [set Chrome as your default browser](https://support.google.com/chrome/answer/95417?co=GENIE.Platform%3DDesktop&hl=en) before executing the file or simply close the non-Chrome browser, open Chrome and go to http://localhost:9999/.
 
 > **NOTE:** We highly recommend you use Chrome to run the platform so that you have a similar environment as developers in case you need help. We are not testing on any other browsers and it is a well-known fact that browsers do behave differently. 
 

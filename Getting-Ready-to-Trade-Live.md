@@ -2,9 +2,9 @@ To start forward-testing or live-trading with your own strategy, you need to fol
 
 Not mentioned there is the following detail:
 
-Make sure the following elements are present in your strategy. If they are not, simply add them: go to the _Open Stage_ element and select _Add Open Execution_ on the menu; do the same with the _Close Stage_, adding _Close Execution_). No need to configure anything, simply make sure the elements are there).
+Make sure the following nodes are present in your strategy. If they are not, simply add them: go to the _Open Stage_ node and select _Add Open Execution_ on the menu; do the same with the _Close Stage_, adding _Close Execution_). No need to configure anything, simply make sure the nodes are there).
 
-| Icon | Element | Stage |
+| Icon | Node | Stage |
 | :---: | :---: | :--- |
 | ![execution](https://user-images.githubusercontent.com/13994516/63542647-25c87e80-c521-11e9-899a-318bd6c62288.png) | Open Execution | Open Stage |
 | ![execution](https://user-images.githubusercontent.com/13994516/63542647-25c87e80-c521-11e9-899a-318bd6c62288.png) | Close Execution | Close Stage |

@@ -22,19 +22,19 @@ As the image below shows, each bot that you run will show a notice under its *Da
 
 ## 2. Link the Trading Bot Data Dependency to the Corresponding Datasets
 
-Now you need to establish the link between *Jason*, the trading bot, and each of the datasets you intend to use, in our case, the *MACD122609* product.
+Now you need to establish a referense between *Jason*, the trading bot, and each of the datasets you intend to use, in our case, the *MACD122609* product.
 
 This is what you need to do:
 
 **a.** Locate Team Masters hitting <kbd>Ctrl or &#8984;</kbd> + <kbd>Alt</kbd> + <kbd>M</kbd> (*M* for *Masters*). Click ![plus](https://user-images.githubusercontent.com/13994516/70042962-121cc180-15c0-11ea-8322-018f78524f39.PNG) on the menu to open the definition.
 
-**b.** Now hit <kbd>Ctrl or &#8984;</kbd> + <kbd>Alt</kbd> + <kbd>M</kbd> (*J* for *Jason*) to find the trading bot definition. This definition is like the *source code* of the bot, represented by a hierarchy of elements. Click ![plus](https://user-images.githubusercontent.com/13994516/70042962-121cc180-15c0-11ea-8322-018f78524f39.PNG) on the menu to open the definition.
+**b.** Now hit <kbd>Ctrl or &#8984;</kbd> + <kbd>Alt</kbd> + <kbd>M</kbd> (*J* for *Jason*) to find the trading bot definition. This definition is like the *source code* of the bot, represented by a hierarchy of nodes. Click ![plus](https://user-images.githubusercontent.com/13994516/70042962-121cc180-15c0-11ea-8322-018f78524f39.PNG) on the menu to open the definition.
 
-**c.** Look around for the *Multi-Period* process definition, and find one of its children elements named Process Dependencies. Click ![plus](https://user-images.githubusercontent.com/13994516/70042962-121cc180-15c0-11ea-8322-018f78524f39.PNG) on the menu to open the definition.
+**c.** Look around for the *Multi-Period* process definition, and find one of its offspring nodes named Process Dependencies. Click ![plus](https://user-images.githubusercontent.com/13994516/70042962-121cc180-15c0-11ea-8322-018f78524f39.PNG) on the menu to open the definition.
 
 [![Jason-01](https://user-images.githubusercontent.com/13994516/70349517-259c8680-1865-11ea-80e3-09e67627c6b9.gif)](https://user-images.githubusercontent.com/13994516/70349517-259c8680-1865-11ea-80e3-09e67627c6b9.gif)
 
-**d.** Click on the *rotational symmetry* setting of the process dependencies element and add two new data dependencies. Releasing the rotational symmetry setting before creating the data dependencies results in the dependencies being created without the rotational symmetry property, as elements inherit the properties of their parents.
+**d.** Click on the *rotational symmetry* setting of the process dependencies node and add two new data dependencies. Releasing the rotational symmetry setting before creating the data dependencies results in the dependencies being created without the rotational symmetry property, as nodes inherit the properties of their parents.
 
 ![Jason-02-Data-Dependencies](https://user-images.githubusercontent.com/13994516/70349729-99d72a00-1865-11ea-8f15-1130d7f78222.gif)
 
@@ -48,14 +48,14 @@ This is what you need to do:
 
 ![Sparta-01-MACD](https://user-images.githubusercontent.com/13994516/70351065-63e77500-1868-11ea-9eed-a410ecf0d7ee.gif)
 
-**h.** All you need to do is link each data dependency you created at the *Multi-Period* process definition in Jason with the corresponding dataset in the *MACD 122609* product definition of the MACD indicator bot. 
+**h.** All you need to do is establish a reference between each data dependency you created at the *Multi-Period* process definition in Jason and the corresponding dataset in the *MACD 122609* product definition of the MACD indicator bot. 
 
 So, go back to Jason, left-click on the *MACD 122609 Market* data dependency and hit <kbd>Ctrl or &#8984;</kbd> + <kbd>&#8594;</kbd> to start panning to the right, dragging the data dependency. You will pan to the right because the Sparta team is spatially located to the right of the Masters team. Keeping the key combination pressed works like a charm and flys you across the workspace at lightning speed.
 
-Once you are in the vicinity of the MACD indicator definition, stop, take a pause and pin the data dependency so that it doesn't fly back to its parent element. Now locate the *Multi-Period-Market* dataset, right-click on the data dependency you just drag and link it to the corresponding dataset.
+Once you are in the vicinity of the MACD indicator definition, stop, take a pause and pin the data dependency so that it doesn't fly back to its parent node. Now locate the *Multi-Period-Market* dataset, right-click on the data dependency you just drag and link it to the corresponding dataset.
 
 [![Sparta-02-MACD-Drag-Dependency](https://user-images.githubusercontent.com/13994516/70351647-aeb5bc80-1869-11ea-94fe-0a8cea4e3987.gif)](https://user-images.githubusercontent.com/13994516/70351647-aeb5bc80-1869-11ea-94fe-0a8cea4e3987.gif)
 
-That's it! Now, do the same with the second data dependency and connect it to the remaining dataset and you are good to go!
+That's it! Now, do the same with the second data dependency and link it to the remaining dataset and you are good to go!
 
 If you wish to use other products of MACD, simply repeat this operation, and the same goes for setting yourself up with any other indicators.

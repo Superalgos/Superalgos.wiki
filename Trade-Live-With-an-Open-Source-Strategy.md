@@ -61,11 +61,13 @@ For Weak Hands Buster:
 | :---: | :---: |
 | ![parameters](https://user-images.githubusercontent.com/13994516/63508921-3f46d780-c4db-11e9-970d-8d5e2ca5ebe3.png) | ![key](https://user-images.githubusercontent.com/13994516/70038709-fe219180-15b8-11ea-9b4f-1e8d3f558362.png) |
 
-Once you've got your API Key from the exchange (see instructions for [Poloniex](Poloniex-API-Keys)), you will enter the public key and secret in the *Exchange Account Key* element: simply replace the *New Key* title with the *public key*, and enter the *secret* clicking *Edit Key Value*.
+First thing is creating an *exchange account key* node using the *Add Key* option on the menu of the *parameters* of the live trading session.
 
-[![Live-03-Key](https://user-images.githubusercontent.com/13994516/70344148-4c54c000-1859-11ea-9c13-1a305e592c7d.gif)](https://user-images.githubusercontent.com/13994516/70344148-4c54c000-1859-11ea-9c13-1a305e592c7d.gif)
+Once you've got your API Key from the exchange (see instructions for [Poloniex](Poloniex-API-Keys)), you will enter the public key and secret in the *Exchange Account Key* node: 
 
-> **NOTE:** You may get an error after you edit your exchange key, as indicated by the red circle surrounding the element in the image above. For the time being, it is safe to ignore the error.
+Select *Confirgure Key Value* on the menu and replace the value of  *name* with your public key, and *secret* with the secret of your key.
+
+[![API-Key-01](https://user-images.githubusercontent.com/13994516/71255383-12da8500-232e-11ea-8a51-7daadd210efb.gif)](https://user-images.githubusercontent.com/13994516/71255383-12da8500-232e-11ea-8a51-7daadd210efb.gif)
 
 ## Check Funds at the Exchange
 

@@ -12,7 +12,7 @@
 
 [![image](https://user-images.githubusercontent.com/13994516/68975616-06758080-07f4-11ea-8859-399c650aa733.png)](https://user-images.githubusercontent.com/13994516/68975616-06758080-07f4-11ea-8859-399c650aa733.png)
 
-The two fundamental elements of a process that need to be defined are the *process output* and the *process dependencies*. We will explore these two in detail.
+The two fundamental nodes of a process that need to be defined are the *process output* and the *process dependencies*. We will explore these two in detail.
 
 You know from earlier explanations what a status report is. Status reports are handled internally by the bot and there isn't much more you need to know about them at this point. We will get back to status reports later on. 
 
@@ -24,7 +24,7 @@ The *execution started event* and the *execution finished event* are too going t
 | :---: |
 | ![output-dataset](https://user-images.githubusercontent.com/13994516/68977580-d9779c80-07f8-11ea-9c3b-a63d14138465.png) |
 
-**The *process output* defines which datasets are impacted by the process. This definition is represented by the *output dataset* elements under *process output* linked to the *dataset definition* of each of Paula's product.**
+**The *process output* defines which datasets are impacted by the process. This definition is represented by the *output dataset* nodes under *process output* referencing the *dataset definition* of each of Paula's product.**
 
 For the sake of clarity, let's expand on the above statement.
 
@@ -34,15 +34,15 @@ We stated earlier that Paula offeres four different products. Each of this produ
 
 The image above shows that relationship.
 
-What we can see in the image above is the definition of the *process output* **of the Multi-Period-Market process**. Notice how the *process output* element has four child elements named *output dataset*. One of the *output dataset* elements **is linked to the Market** *dataset definition* of the Bollinger Channels *product definition*.
+What we can see in the image above is the definition of the *process output* **of the Multi-Period-Market process**. Notice how the *process output* node has four offspring nodes named *output dataset*. One of the *output dataset* nodes **is referencing the Market** *dataset definition* of the Bollinger Channels *product definition*.
 
-The rest of the *output dataset* elements are linked to the corresponding Market *dataset definition* of the rest of Paula's products, which are out of the boundaries of the image.
+The rest of the *output dataset* nodes are linked to the corresponding Market *dataset definition* of the rest of Paula's products, which are out of the boundaries of the image.
 
-Similarly, the *output dataset* elements of the Multi-Period-Daily process are linked to the Daily *dataset definition* of each product. Feel free to go and check for yourself.
+Similarly, the *output dataset* nodes of the Multi-Period-Daily process are linked to the Daily *dataset definition* of each product. Feel free to go and check for yourself.
 
-> **NOTE:** Notice how this link is represented by a white dotted line, instead of an orange or yellow dotted line. As you already know, yellow (or orange) lines denote a hierarchical relationship between elements. On the other hand, a white dotted line represents a functional relationship.
+> **NOTE:** Notice how this link is represented by a faint grey dotted line, instead of an orange or yellow dotted line. As you already know, yellow (or orange) lines denote a hierarchical relationship between nodes. On the other hand, a grey dotted line represents a [reference](References)].
 
-**The ultimate effect of linking the *output dataset* with a product *dataset definition* is that—upon execution—every time the process finishes a processing cycle, it triggers an event that may be consumed by other entities. These events indicate that the corresponding datasets (the ones impacted by the process as per the *process output* definition) have been updated.**
+**The ultimate effect of establishing a reference from the *output dataset* to a product *dataset definition* is that—upon execution—every time the process finishes a processing cycle, it triggers an event that may be consumed by other entities. These events indicate that the corresponding datasets (the ones impacted by the process as per the *process output* definition) have been updated.**
 
 An example of other entities that may be listening to such events is that of plotters. Plotters read datasets and create graphical representations of this data over the charts. You surely have noticed that the charts are constantly updating the information in form of candles and indicators in realtime, syncronized with the data being extracted from the exchange by Charly, the sensor bot. That kind of automatism is possible thanks to the events processes trigger every time an execution cycle is finished, signaling to everyone listening that new data is available on each of the impacted datasets.
 

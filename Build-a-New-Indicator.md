@@ -94,11 +94,11 @@ Within the indicator, select *Add Process Definition*, label it as *Multi-Period
   
 Within the *Process Definition*, select *Add Missing Items*.
 
-Go to the *Process Output* element recently added and select *Add Output Dataset*. The process will have one single output as the indicator has a single product.
+Go to the *Process Output* node recently added and select *Add Output Dataset*. The process will have one single output as the indicator has a single product.
 
-Go to the *Process Dependencies* element and add two *Status Dependencies*.
+Go to the *Process Dependencies* node and add two *Status Dependencies*.
 
-Link the first *Status Dependecy* to the *Status Report* of the *Process Definition*, lbel it *Self*, and edit its code as follows:
+Link the first *Status Dependecy* to the *Status Report* of the *Process Definition* to establish a reference, label it *Self*, and edit its code as follows:
 
 ```js
 {
@@ -106,7 +106,7 @@ Link the first *Status Dependecy* to the *Status Report* of the *Process Definit
 }
 ```
 
-> **NOTE:** It is good practice to use the label on top of elements, in particular of those that are linked to other elements, to describe precisely such relationships, as they may not be obvious when the element they link to is hidden. This makes relationships easier to track, and data becomes more usable in general.
+> **NOTE:** It is good practice to use the label on top of nodes, in particular of those that are referencing other nodes, to describe precisely such relationships, as they may not be obvious when the node they link to is hidden. This makes references easier to track, and data becomes more usable in general.
 
 Link the second *Status Dependency* to the *Status Report* of team Masters' Olivia's *Multi-Period-Market* *Process Definition*, label it as *Ending: Olivia*, and edit its code as follows:
 
@@ -116,11 +116,11 @@ Link the second *Status Dependency* to the *Status Report* of team Masters' Oliv
 }
 ```
 
-Go back to the *Process Dependencies*, select *Add Data Dependency*, labelling the element as *Olivia Candles*. Link this dependency to Olivia's *Multi-Period-Market* *Dataset Definition* of the Candles *Product Definition*.
+Go back to the *Process Dependencies*, select *Add Data Dependency*, labelling the node as *Olivia Candles*. Link this dependency to Olivia's *Multi-Period-Market* *Dataset Definition* of the Candles *Product Definition*.
 
 Go to the *Execution Started Event*, label it as *Olivia* and link it to Olivia's *Multi-Period-Market* *Process Definition* *Execution Finished Event*.
 
-> **NOTE:** Notice how the label may be more or less descriptive depending on what element you are dealing with. For instance, we named the *Data Dependency* as *Olivia Candles*, because such a dependency may be linked to any of Olivia's products. However, we named the *Execution Started Event* simply *Olivia*, because such event will most likely be linked to the matching type of process (in this case *Multi-Period-Market*).
+> **NOTE:** Notice how the label may be more or less descriptive depending on what node you are dealing with. For instance, we named the *Data Dependency* as *Olivia Candles*, because such a dependency may be linked to any of Olivia's products. However, we named the *Execution Started Event* simply *Olivia*, because such event will most likely be referencing the matching type of process (in this case *Multi-Period-Market*).
 
 With this, the Multi-Period-Market process is defined.
 
@@ -170,11 +170,11 @@ Within the indicator, select *Add Process Definition*, label it as *Multi-Period
 }
 ```
   
-Within the *Process Definition*, select *Add Missing Items*. Activate the *rotational symetry* option in each of the item's menu so that they get in order of precedence around the *Process Definition* element.
+Within the *Process Definition*, select *Add Missing Items*. Activate the *rotational symetry* option in each of the item's menu so that they get in order of precedence around the *Process Definition* node.
 
-Go to the *Process Output* element recently added and select *Add Output Dataset*. The process will have one single output as the indicator has a single product.
+Go to the *Process Output* node recently added and select *Add Output Dataset*. The process will have one single output as the indicator has a single product.
 
-Go to the *Process Dependencies* element and add three *Status Dependencies*.
+Go to the *Process Dependencies* node and add three *Status Dependencies*.
 
 Link the first *Status Dependecy* to the *Status Report* of the *Process Definition*, label it as *Self*, and edit its code as follows:
 
@@ -308,9 +308,9 @@ Go to the *Process Output* of each of the process (*Multi-Period-Market* and *Mu
 
 Go to the *Product Definition* and select *Add Missing Items*. You may delete the *Calculations Procedure* as we will not need it for this product.
 
-Go to the *Data Building Procedure*, add a *Procedure Initialization* and a *Procedure Loop* elements.
+Go to the *Data Building Procedure*, add a *Procedure Initialization* and a *Procedure Loop* nodes.
 
-Go to the *Procedure Initialization* element and use the following code:
+Go to the *Procedure Initialization* node and use the following code:
 
 ```JS
 /* 
@@ -338,7 +338,7 @@ let candle = record.current // Our main dependencies are candles
 variable.last200.push(candle.close) // Add the current close value to the last 200 array.
 
 if (variable.last200.length > 200) {
-    variable.last200.splice(0, 1) // Remove the first element of the array to keep it at a maximun of 200 elements.
+    variable.last200.splice(0, 1) // Remove the first node of the array to keep it at a maximun of 200 nodes.
 }
 
 variable.sma20 = calculateSMA(20)

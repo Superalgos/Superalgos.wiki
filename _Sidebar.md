@@ -71,8 +71,12 @@ Learn how to build your own strategies or improve existing ones.
 * [Multiple forward-testing or live-trading sessions](Multiple-Forward-Testing-or-Live-Trading-Sessions)
 * [Poloniex API keys](Poloniex-API-Keys)
 
-### Advanced Use
+### Productivity Tools
 
+* [References](References)
+* [Backups](Backups)
+* [Clones](Clones)
+* [Shares](Shares)
 * [Working with multiple definitions](Working-with-Multiple-Definitions)
 * [Telegram announcements](Telegram-Announcements)
 
@@ -103,5 +107,6 @@ Learn how to build indicators and produce added-value datasets, the key to incre
 ### How to...
 
 * [Build a new indicator](Build-a-New-Indicator)
+* [Build a plotter](Build-a-Plotter)
 ___
 [<kbd>BACK TO TOP &#8593;</kbd>](#)

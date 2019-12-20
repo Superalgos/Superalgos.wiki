@@ -18,7 +18,7 @@ As the Superalgos Trading Protocol indicates, the definition of strategies is do
 * Manage Stage
 * Close Stage
 
-We will review each stage, one by one, but let's first discuss the common elements among them.
+We will review each stage, one by one, but let's first discuss the common nodes among them.
 
 Becoming familiar with the Superalgos Trading Protocol will significantly increase your understanding of how to build strategies, so we highly recommend reading either of the following articles:
 
@@ -56,7 +56,7 @@ Put in other words, events may be triggered in different circumstances, meaning 
 
 Thanks to the implementation of the Superalgos Trading Protocol, all strategies built within the Superalgos Platform are portable. This means that people may use strategies built by other people or groups of people.
 
-You may import any element—formulas, conditions, situations, phases, stages, complete strategies, complete trading systems, and even complete workspaces—simply by dragging and dropping them on the workspace.
+You may import any node—formulas, conditions, situations, phases, stages, complete strategies, complete trading systems, and even complete workspaces—simply by dragging and dropping them on the workspace.
 
 [![Designer-01-Drop-Workspace](https://user-images.githubusercontent.com/13994516/67271115-34e49200-f4ba-11e9-9309-e9e7046384a0.gif)](https://user-images.githubusercontent.com/13994516/67271115-34e49200-f4ba-11e9-9309-e9e7046384a0.gif)
 

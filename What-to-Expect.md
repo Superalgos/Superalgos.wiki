@@ -28,5 +28,5 @@ We value highly all feedback. We are listening and actively participating in the
 
 We keep a wish list for new features in the form of [issues in this repository](https://github.com/Superalgos/Platform/issues). If you are missing a key feature, feel free to open an issue using the ```improvement``` label.
 
-However, bear in mind that the platform is at an early stage of development and that the current priority is stabilization and delivery of core features.
+However, bear in mind that the platform is at an early stage of development and that the current priority is stabilization and delivery of core functionality.
 

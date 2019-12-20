@@ -8,7 +8,7 @@
 
 ## Introduction
 
-Now that we have covered every element of processes definitions, let's go back to the top level structure and do the same with the branch of *products definitions*.
+Now that we have covered processes definitions, let's go back to the top level structure and do the same with the structure of *products definitions*.
 
 We will take a look into Paula's Bollinger Standard Channels product and explore the three main definitions required: *records definition*, *dataset definitions*, *calculation procedures* and *data building procedure*.
 
@@ -16,7 +16,7 @@ We will take a look into Paula's Bollinger Standard Channels product and explore
 | :---: | :---: | :---: | :---: |
 | ![record-definition](https://user-images.githubusercontent.com/13994516/69095231-2efab600-0a52-11ea-84e0-595c5597b15c.png) | ![dataset-definition](https://user-images.githubusercontent.com/13994516/69095229-2efab600-0a52-11ea-9279-25547dfe8bf1.png) | ![calculations-procedure](https://user-images.githubusercontent.com/13994516/69095232-2efab600-0a52-11ea-9ce4-759cc38cadc7.png) | ![data-building-procedure](https://user-images.githubusercontent.com/13994516/69166812-265abc00-0af4-11ea-859c-299fa6ffc793.png)
 
-But first, let's take a look at the image below, showing a piece of configuration available within the main *product definition* element.
+But first, let's take a look at the image below, showing a piece of configuration available within the main *product definition* node.
 
 [![Indicators-Product-Definition-01](https://user-images.githubusercontent.com/13994516/69140177-4a050e80-0ac2-11ea-8374-114ca00a0d08.gif)](https://user-images.githubusercontent.com/13994516/69140177-4a050e80-0ac2-11ea-8374-114ca00a0d08.gif)
 
@@ -34,7 +34,7 @@ But first, let's take a look at the image below, showing a piece of configuratio
 
 * ```pluralVariableName``` is the plural form of the variable.
 
-> **NOTE:** Remember that names set in configuration files are the ones used in the bot's code, not the label that may be set directly over the element. You may use a descriptive name on the label as a personal reference if you wish, but it will never be used in the code.
+> **NOTE:** Remember that names set in configuration files are the ones used in the bot's code, not the label that may be set directly over the node. You may use a descriptive name on the label as a personal reference if you wish, but it will never be used in the code.
 
 ## Records Definition
 
@@ -44,7 +44,7 @@ This is where indicators define how many fields, what fields and in which order 
 | :---: |
 | ![record-property](https://user-images.githubusercontent.com/13994516/69135300-35704880-0ab9-11ea-8f40-aacdc6334047.png) |
 
-Records may have as many properties as required. Remember that the order in which record properties are defined around the parent *record definition* element is the order in which they are stored in the actual record.
+Records may have as many properties as required. Remember that the order in which record properties are defined around the parent *record definition* node is the order in which they are stored in the actual record.
 
 Record properties have an internal configuration:
 
@@ -106,7 +106,7 @@ The code is pretty much self explanatory:
 
 [![Indicators-Dataset-Definitions-Links-01](https://user-images.githubusercontent.com/13994516/69176546-324f7980-0b06-11ea-91cb-1b421f62d466.gif)](https://user-images.githubusercontent.com/13994516/69176546-324f7980-0b06-11ea-91cb-1b421f62d466.gif)
 
-The image above shows the link that needs to be present between the *dataset definition* and the corresponding *output dataset* defined as the *process output*.
+The image above shows the reference that needs to be present between the *dataset definition* and the corresponding *output dataset* defined as the *process output*.
 
 ## Calculations Procedure
 
@@ -116,7 +116,7 @@ The calculations procedure is where the processing of calculated properties take
 | :---: | :---: |
 | ![procedure-initialization](https://user-images.githubusercontent.com/13994516/69167799-d1b84080-0af5-11ea-9012-be9298397ec4.png) | ![procedure-loop](https://user-images.githubusercontent.com/13994516/69167802-d1b84080-0af5-11ea-9880-2dc4c5c5e744.png) |
 
-The procedure has two branches:
+The procedure has two structure of nodes:
 
 * **Procedure initialization** allows running a piece of code before the recursive process starts, and it is mostly used to initialize variables.
 
@@ -164,7 +164,7 @@ The *data building procedure* is the section in which the operations the bot wil
 | :---: | :---: |
 | ![procedure-initialization](https://user-images.githubusercontent.com/13994516/69167799-d1b84080-0af5-11ea-9012-be9298397ec4.png) | ![procedure-loop](https://user-images.githubusercontent.com/13994516/69167802-d1b84080-0af5-11ea-9880-2dc4c5c5e744.png) |
 
-As you may figure, the *data building procedure* works pretty much like the *calculations procedure*, with a *procedure initialization* branch and a *procedure loop* branch.
+As you may figure, the *data building procedure* works pretty much like the *calculations procedure*, with a *procedure initialization* structure of nodes and a *procedure loop* structure of nodes.
 
 Let's take a peek at the code Paula uses to build the Bollinger Standard Channels out of the Bollinger Bands dataset offered by Chris.
 

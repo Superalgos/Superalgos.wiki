@@ -47,7 +47,7 @@ You will need this token at a later time.
 
 ## Setting Up the Telegram Bot in the Platform
 
-**1.** You will set up your bot in a backtesting session, so that you may easily test the announcements. Go to any of your backtesting sessions and add the *Social Bot* element using the menu.
+**1.** You will set up your bot in a backtesting session, so that you may easily test the announcements. Go to any of your backtesting sessions and add the *Social Bot* node using the menu.
 
 **2.** On the Social Bots menu click add a *Telegram Bot*, open the menu and click *Edit Telegram Bot*. Now replace the placeholder text with the actual *botToken* and *chatId* you got earlier:
 
@@ -68,7 +68,7 @@ The platform now has everything it needs to communicate with your Telegram bot.
 
 You will create an original announcement by clicking *Add Announcement* on the Telegram bot menu.
 
-> **NOTE:** You may create as many announcements as you wish. Each announcement carries the ID of the Telegram Bot element in which it is created. This means you can have multiple Telegram Bots with any number of announcements each.
+> **NOTE:** You may create as many announcements as you wish. Each announcement carries the ID of the Telegram Bot node in which it is created. This means you can have multiple Telegram Bots with any number of announcements each.
 
 There are two different ways in which you can customize announcements:
 
@@ -143,7 +143,7 @@ For instance, ```"valueVariation": 0.5``` means a new announcement will be broad
 
 ## Placing and Testing Announcements
 
-Every announcement you create needs to be attached to the event it is intended for. You will detach the announcement from the Telegram Bot element, drag it to the vicinity of the target event, and attach it to the event.
+Every announcement you create needs to be attached to the event it is intended for. You will detach the announcement from the Telegram Bot node, drag it to the vicinity of the target event, and attach it to the event.
 
 If you prefer, instead of dragging the announcement across the workspace which may be inconvenient, you may simply back it up and drop a copy right next to the target event.
 
@@ -155,7 +155,7 @@ It's now time to test your set up. Run your backtesting session and you should s
 
 It is unlikely that you will want to use the announcements feature from within a backtesting session. A more likely scenario is you will want to use it with a paper-trading session (to generate signals) or from your live trading session, to monitor the activity of your strategy.
 
-All you need to do to finish your set up is detach the Social Bot element from the backtesting session where it originated, and attach it to the session you wish to use. Make sure the corresponding tasks are stopped before detaching and attaching it.
+All you need to do to finish your set up is detach the Social Bot node from the backtesting session where it originated, and attach it to the session you wish to use. Make sure the corresponding tasks are stopped before detaching and attaching it.
 
 That's it!
 

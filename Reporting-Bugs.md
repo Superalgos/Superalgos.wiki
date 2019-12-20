@@ -10,7 +10,7 @@ We highly appreciate bug reports. This is what you need to do:
 
  [LICEcap](https://www.cockos.com/licecap/) is a lightweight, simple platform that can help you with that. If developers can reproduce the issue, half of the problem is solved already.
  
- If the issue seems to happen under specific conditions, you might want to share your _Definitions_ with developers. To do this, go to the Definitions element in your workspace and select _Share_ in the menu. A file containing your strategy and other parameters, but NOT your API keys, will download to your browser's download folder. Upload this file to the issue only if you feel comfortable with sharing it openly. If not, then wait for developers to contact you.
+ If the issue seems to happen under specific conditions, you might want to share your _Definitions_ with developers. To do this, go to the Definitions node in your workspace and select _Share_ in the menu. A file containing your strategy and other parameters, but NOT your API keys, will download to your browser's download folder. Upload this file to the issue only if you feel comfortable with sharing it openly. If not, then wait for developers to contact you.
  
  Please make sure you enable Github notifications when someone responds to the issue, as developers may want to ask questions.
  

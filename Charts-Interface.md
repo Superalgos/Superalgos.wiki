@@ -1,14 +1,14 @@
 ## Topics
 
-* [Main elements](#main-elements)
+* [Main nodes](#main-nodes)
 * [Mouse navigation](#mouse-navigation)
 * [Keyboard navigation](#keyboard-navigation)
 * [Layers panel](#layers-panel)
 * [Floating panels](#floating-panels)
 
-## Main Elements
+## Main Nodes
 
-Notice the following three elements relative to the position of the mouse pointer:
+Notice the following three nodes relative to the position of the mouse pointer:
 
 **1.** Above, the current datetime. This is the date and time at the mouse pointer position.
 
@@ -16,7 +16,7 @@ Notice the following three elements relative to the position of the mouse pointe
 
 **3.** Below, the current time period (time frame or candle size if you wish). This is the currently displayed time period—not only for candles but for any other object plotted across available layers.
 
-[![Charts-01-Main-Elements](https://user-images.githubusercontent.com/13994516/67268983-141a3d80-f4b6-11e9-96cc-c0dc3d9188f7.gif)](https://user-images.githubusercontent.com/13994516/67268983-141a3d80-f4b6-11e9-96cc-c0dc3d9188f7.gif)
+[![Charts-01-Main-Nodes](https://user-images.githubusercontent.com/13994516/67268983-141a3d80-f4b6-11e9-96cc-c0dc3d9188f7.gif)](https://user-images.githubusercontent.com/13994516/67268983-141a3d80-f4b6-11e9-96cc-c0dc3d9188f7.gif)
 
 ## Mouse Navigation
 
