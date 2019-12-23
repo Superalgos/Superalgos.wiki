@@ -8,11 +8,11 @@ The platform's data processing functionality is highly flexible and works under 
 
 The vast majority of the complexity of processing data is handled internally by the bots and you don't really need to deal with that complexity or even understand it. The platform isolates complexity and only exposes you to the crucial elements that determine what you wish to accomplish.
 
-This section of the User Manual will first provide you with some technical understanding of how data is handled by the platform. Once the theoretical framework is layed out, it will guide you through the process of modifying existing datasets and building your own.
+This section of the User Manual will first provide you with some technical understanding of how data is handled by the platform. Once the theoretical framework is laid out, it will guide you through the process of modifying existing datasets and building your own.
 
 The core of the functionality this section unveils covers—in essence—the following points:
 
-* The capacity to define any number of calculation processes that may feed from each other's outputs, resulting in a wheath of *information* that may be consumed by trading strategies.
+* The capacity to define any number of calculation processes that may feed from each other's outputs, resulting in a wealth of *information* that may be consumed by trading strategies.
 
 * The properties and characteristics of datasets resulting from the execution of such processes (how and where they are stored, in what format, how they are consumed internally and potentially by other systems).
 
