@@ -5,8 +5,6 @@
 * [Moving Average Convergence/Divergence (MACD)](#moving-average-convergencedivergence-macd)
 * [Relative Strength Index (RSI)](#relative-strength-index-rsi)
 
-> **WARNING:** Bear in mind these indicators cannot be plotted over the charts, as the corresponding plotters have not been released yet. Consider these indicators *experimental* until we can plot them over the charts and visually validate that the data makes sense.
-
 ## Simple Moving Average (SMA)
 
 There are three products pre-configured to start calculating as soon as you start the corresponding task, each with different period configurations:
