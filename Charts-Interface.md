@@ -1,14 +1,14 @@
 ## Topics
 
-* [Main nodes](#main-nodes)
+* [Main elements](#main-elements)
 * [Mouse navigation](#mouse-navigation)
 * [Keyboard navigation](#keyboard-navigation)
 * [Layers panel](#layers-panel)
 * [Floating panels](#floating-panels)
 
-## Main Nodes
+## Main Elements
 
-Notice the following three nodes relative to the position of the mouse pointer:
+Notice the following three elements relative to the position of the mouse pointer:
 
 **1.** Above, the current datetime. This is the date and time at the mouse pointer position.
 
